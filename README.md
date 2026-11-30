@@ -14,6 +14,20 @@ This tool gives the repository three kinds of evidence, automatically and repeat
 2. **Metadata health.** Every record scored against the repository's own mandatory fields, with a CSV fix list for curators.
 3. **Language gaps.** A heat map of resources per official language and resource type, with the largest gaps listed.
 
+## Screenshots
+
+The Reuse evidence tab: key findings, headline numbers and why some citing works cannot be linked to a single resource.
+
+![Reuse evidence tab: key findings, headline numbers and unlinked works](docs/screenshots/reuse-overview.png)
+
+The most reused resources, and every resource with evidence. Select a row to see the citing works, what matched and why a match was marked "possible".
+
+![Most reused resources and the table of resources with evidence](docs/screenshots/reuse-resources.png)
+
+The repository wide list of publications that mention a SADiLaR handle.
+
+![Publications that mention a repository handle](docs/screenshots/reuse-mentions.png)
+
 ## Findings
 
 <!-- findings:start -->
