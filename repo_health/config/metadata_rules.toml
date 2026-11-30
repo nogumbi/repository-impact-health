@@ -1,0 +1,135 @@
+# Metadata rules for SADiLaR repository records.
+#
+# Curators can edit this file without changing code. Each [[rules]] entry has:
+#   id        unique name, used in the CSV fix list
+#   label     short human readable name
+#   severity  "mandatory" or "recommended"
+#   check     one of the check types below
+#   fields    DSpace metadata fields to look in (any one is enough)
+#   fix       advice shown to curators when the rule fails
+#
+# Check types:
+#   present       at least one non-empty value in any listed field
+#   min_length    like present, and the longest value has at least min_length characters
+#   pattern       every value matches the regular expression in `pattern` (and one exists)
+#   downloadable  the item has at least one file in its ORIGINAL bundle, or a value
+#                 in any of `external_link_fields`
+#
+# Source: "Minimum (mandatory) metadata fields" and "Recommended fields" on
+# https://sadilar.org/metadata-procedures/ (read November 2026).
+
+[scoring]
+# A record's score is the weighted share of rules it passes, from 0 to 100.
+mandatory_weight = 2
+recommended_weight = 1
+
+# ----- Mandatory fields (from the metadata procedures page) -----
+
+[[rules]]
+id = "title"
+label = "Title"
+severity = "mandatory"
+check = "present"
+fields = ["dc.title"]
+fix = "Add a title."
+
+[[rules]]
+id = "creator"
+label = "Author or creator"
+severity = "mandatory"
+check = "present"
+fields = ["dc.contributor.author", "dc.creator"]
+fix = "Add at least one author or creator (dc.contributor.author)."
+
+[[rules]]
+id = "date_issued"
+label = "Date issued"
+severity = "mandatory"
+check = "pattern"
+fields = ["dc.date.issued"]
+pattern = '^\d{4}(-\d{2}(-\d{2})?)?$'
+fix = "Add the date issued as YYYY, YYYY-MM or YYYY-MM-DD."
+
+[[rules]]
+id = "subject"
+label = "Subject or keywords"
+severity = "mandatory"
+check = "present"
+fields = ["dc.subject"]
+fix = "Add subject keywords (dc.subject) so the resource can be found by topic."
+
+[[rules]]
+id = "language_code"
+label = "Language as an ISO 639 code"
+severity = "mandatory"
+check = "pattern"
+fields = ["dc.language.iso"]
+pattern = '^[a-z]{2,3}$'
+fix = "Add the language of the content as an ISO 639-1 or 639-2 code in dc.language.iso (for example zu or zul)."
+
+[[rules]]
+id = "publisher"
+label = "Publisher"
+severity = "mandatory"
+check = "present"
+fields = ["dc.publisher"]
+fix = "Add the publisher."
+
+[[rules]]
+id = "description"
+label = "Description"
+severity = "mandatory"
+check = "min_length"
+fields = ["dc.description", "dc.description.abstract"]
+min_length = 40
+fix = "Add a description of at least a sentence: what the resource contains and how it was made."
+
+[[rules]]
+id = "contact_name"
+label = "Contact person name"
+severity = "mandatory"
+check = "present"
+fields = ["dc.contact.name"]
+fix = "Add a contact person (dc.contact.name)."
+
+[[rules]]
+id = "contact_email"
+label = "Contact person email"
+severity = "mandatory"
+check = "present"
+fields = ["dc.contact.email"]
+fix = "Add a contact email (dc.contact.email)."
+
+# ----- Recommended fields that matter most for reuse -----
+
+[[rules]]
+id = "licence"
+label = "Licence"
+severity = "recommended"
+check = "present"
+fields = ["dc.rights.license", "dc.rights", "dc.rights.uri"]
+fix = "State the licence (dc.rights.license). Without it, people cannot legally reuse the resource."
+
+[[rules]]
+id = "downloadable"
+label = "Downloadable file or link"
+severity = "recommended"
+check = "downloadable"
+external_link_fields = ["local.url", "dc.source.uri"]
+fix = "Upload the resource files, or add a link to where they can be obtained (local.url)."
+
+[[rules]]
+id = "persistent_identifier"
+label = "Resource identifier (ISLRN or DOI)"
+severity = "recommended"
+check = "present"
+fields = ["dc.identifier.islrn", "dc.identifier.doi"]
+fix = "Request an ISLRN or DOI so publications can cite the resource unambiguously."
+
+[[rules]]
+id = "citation"
+label = "Citation"
+severity = "recommended"
+check = "present"
+fields = ["dc.identifier.citation"]
+fix = "Add a recommended citation, ideally the paper that describes the resource."

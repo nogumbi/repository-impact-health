@@ -1,0 +1,4618 @@
+[
+ {
+  "handle": "20.500.12185/145",
+  "title": "CKarma",
+  "description": "CKarma is a compound analyser for Afrikaans, to be used for the detection of word boundaries within compounds. It takes as input a string, and produces as output an analysed string, without any tags. For example, the string &quot;hondehokdak&quot; (&apos;dog house roof&apos;) will be analysed as &quot;hond _ e + hok + dak&quot;, where the plus sign indicates the beginning of an independent constituent, and the underscore the beginning of a dependent constituent (i.e. a valence morpheme). CKarma is a C5 classifier, trained on data consisting of circa 47,000 compound and 7,000 non-compounds. The resulting decision tree and cases can be converted to C code by means of a script written by MM van Zaanen. This C code can then be implemented in any other system.",
+  "url": "https://hdl.handle.net/20.500.12185/145",
+  "date_issued": "2015-01-30",
+  "languages": [
+   "af"
+  ],
+  "resource_type": "tool",
+  "licence": "",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 0,
+  "access_status": "metadata.only",
+  "fields": {
+   "dc.date.accessioned": [
+    "2018-02-05T07:33:07Z",
+    "2018-03-05T14:58:06Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T07:33:07Z",
+    "2018-03-05T14:58:06Z"
+   ],
+   "dc.date.issued": [
+    "2015-01-30"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/145"
+   ],
+   "dc.description": [
+    "CKarma is a compound analyser for Afrikaans, to be used for the detection of word boundaries within compounds. It takes as input a string, and produces as output an analysed string, without any tags. For example, the string &quot;hondehokdak&quot; (&apos;dog house roof&apos;) will be analysed as &quot;hond _ e + hok + dak&quot;, where the plus sign indicates the beginning of an independent constituent, and the underscore the beginning of a dependent constituent (i.e. a valence morpheme). CKarma is a C5 classifier, trained on data consisting of circa 47,000 compound and 7,000 non-compounds. The resulting decision tree and cases can be converted to C code by means of a script written by MM van Zaanen. This C code can then be implemented in any other system."
+   ],
+   "dc.language.iso": [
+    "afr"
+   ],
+   "dc.publisher": [
+    "North-West University",
+    "Centre for Text Technology (CTexT)"
+   ],
+   "dc.title": [
+    "CKarma"
+   ],
+   "dc.type": [
+    "Modules"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Compound Analyser"
+   ],
+   "dc.version": [
+    "N/A"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Afrikaans"
+   ],
+   "local.collection.primary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/166",
+  "title": "Multilingual Parliamentary / Political Terminology List",
+  "description": "502 English source terms with their equivalents in the ten other official South African languages. The project built on a 2003 initiative of the national Parliament and the provincial legislatures of the Western and Eastern Cape. Terms were extracted from Hansard reports, parliamentary proceedings and papers, and legislation. Please contact the National Language Service for usage conditions.",
+  "url": "https://hdl.handle.net/20.500.12185/166",
+  "date_issued": "2017-03-03",
+  "languages": [
+   "af",
+   "en",
+   "nr",
+   "xh",
+   "zu",
+   "st",
+   "nso",
+   "tn",
+   "ss",
+   "ve",
+   "ts"
+  ],
+  "resource_type": "dictionary",
+  "licence": "",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 0,
+  "access_status": "metadata.only",
+  "fields": {
+   "dc.date.accessioned": [
+    "2018-02-05T07:33:09Z",
+    "2018-03-05T14:58:11Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T07:33:09Z",
+    "2018-03-05T14:58:11Z"
+   ],
+   "dc.date.issued": [
+    "2017-03-03"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/166"
+   ],
+   "dc.description": [
+    "502 English source terms with their equivalents in the ten other official South African languages. The project built on a 2003 initiative of the national Parliament and the provincial legislatures of the Western and Eastern Cape. Terms were extracted from Hansard reports, parliamentary proceedings and papers, and legislation. Please contact the National Language Service for usage conditions."
+   ],
+   "dc.language.iso": [
+    "afr",
+    "eng",
+    "nbl",
+    "xho",
+    "zul",
+    "sot",
+    "nso",
+    "tsn",
+    "ssw",
+    "ven",
+    "tso"
+   ],
+   "dc.publisher": [
+    "Terminology Coordination Section of the National Language Service, Department of Arts and Culture"
+   ],
+   "dc.title": [
+    "Multilingual Parliamentary / Political Terminology List"
+   ],
+   "dc.type": [
+    "Data"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "N/A"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Sesotho sa Leboa (Sepedi)",
+    "Afrikaans",
+    "English",
+    "isiNdebele",
+    "isiXhosa",
+    "isiZulu",
+    "Setswana",
+    "Sesotho",
+    "Siswati",
+    "Tshivenda",
+    "Xitsonga"
+   ],
+   "dc.format.size": [
+    "502 terms"
+   ],
+   "local.collection.primary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/186",
+  "title": "isiNdebele Spelling Checker 1.0",
+  "description": "Spelling checkers and hyphenators for South African languages compatible with Microsoft® Office 2000, XP, 2003, 2007, 2010 or Microsoft® Office 2013.  Extended research by CTexT ensures that spell checking and hyphenation occur effortlessly within the parameters of the standard written variant of each language. It also includes a comprehensive word list and hyphenation.",
+  "url": "https://hdl.handle.net/20.500.12185/186",
+  "date_issued": "2013-07-01",
+  "languages": [
+   "nr"
+  ],
+  "resource_type": "tool",
+  "licence": "",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 0,
+  "access_status": "metadata.only",
+  "fields": {
+   "dc.date.accessioned": [
+    "2018-02-05T07:33:01Z",
+    "2018-03-05T14:58:16Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T07:33:01Z",
+    "2018-03-05T14:58:16Z"
+   ],
+   "dc.date.issued": [
+    "2013-07-01"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/186"
+   ],
+   "dc.description": [
+    "Spelling checkers and hyphenators for South African languages compatible with Microsoft® Office 2000, XP, 2003, 2007, 2010 or Microsoft® Office 2013.  Extended research by CTexT ensures that spell checking and hyphenation occur effortlessly within the parameters of the standard written variant of each language. It also includes a comprehensive word list and hyphenation."
+   ],
+   "dc.language.iso": [
+    "nbl"
+   ],
+   "dc.publisher": [
+    "Centre for Text Technology (CTexT)"
+   ],
+   "dc.title": [
+    "isiNdebele Spelling Checker 1.0"
+   ],
+   "dc.type": [
+    "Applications"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.version": [
+    "N/A"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "isiNdebele"
+   ],
+   "local.collection.primary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/236",
+  "title": "Sepedi Pronunciation Dictionary",
+  "description": "A pronunciation dictionary for Sepedi ASR system was created from transcriptions of speech data collected.",
+  "url": "https://hdl.handle.net/20.500.12185/236",
+  "date_issued": "2015-01-27",
+  "languages": [
+   "nso"
+  ],
+  "resource_type": "dictionary",
+  "licence": "",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 0,
+  "access_status": "metadata.only",
+  "fields": {
+   "dc.date.accessioned": [
+    "2018-02-05T07:33:05Z",
+    "2018-03-05T14:58:29Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T07:33:05Z",
+    "2018-03-05T14:58:29Z"
+   ],
+   "dc.date.issued": [
+    "2015-01-27"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/236"
+   ],
+   "dc.description": [
+    "A pronunciation dictionary for Sepedi ASR system was created from transcriptions of speech data collected."
+   ],
+   "dc.language.iso": [
+    "nso"
+   ],
+   "dc.publisher": [
+    "University of Limpopo (Turfloop Campus)"
+   ],
+   "dc.title": [
+    "Sepedi Pronunciation Dictionary"
+   ],
+   "dc.type": [
+    "Data"
+   ],
+   "dc.media.type": [
+    "Speech"
+   ],
+   "dc.media.category": [
+    "Pronunciation dictionaries"
+   ],
+   "dc.version": [
+    "N/A"
+   ],
+   "dc.languages": [
+    "Sesotho sa Leboa (Sepedi)"
+   ],
+   "local.collection.primary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/308",
+  "title": "NCHLT isiNdebele Text Corpora",
+  "description": "Collection of source text documents, genre classified text documents, raw corpus, clean corpus, lexicon, frequency list and named-entity lists developed during the NCHLT Text project.",
+  "url": "https://hdl.handle.net/20.500.12185/308",
+  "date_issued": "2014-05-30",
+  "languages": [
+   "nr"
+  ],
+  "resource_type": "corpus",
+  "licence": "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode",
+  "doi": "",
+  "islrn": "858-844-618-880-3",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode"
+   ],
+   "dc.contributor.author": [
+    "Martin Puttkammer",
+    "Martin Schlemmer",
+    "Wikus Pienaar",
+    "Ruan Bekker"
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:25:51Z",
+    "2018-03-05T17:46:18Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:25:51Z",
+    "2018-03-05T17:46:18Z"
+   ],
+   "dc.date.issued": [
+    "2014-05-30"
+   ],
+   "dc.identifier.citation": [
+    "Eiselen, E.R. &amp; Puttkammer, M.J. 2014. Developing text resources for ten South African languages. (In Proceedings of the 9th International Conference on Language Resources and Evaluation, Reykjavik, Iceland. p. 3698-3703)"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/308"
+   ],
+   "dc.identifier.islrn": [
+    "858-844-618-880-3"
+   ],
+   "dc.description": [
+    "Collection of source text documents, genre classified text documents, raw corpus, clean corpus, lexicon, frequency list and named-entity lists developed during the NCHLT Text project."
+   ],
+   "dc.format.extent": [
+    "9.16 Mb"
+   ],
+   "dc.format.medium": [
+    "Text",
+    "UTF8"
+   ],
+   "dc.language.iso": [
+    "nbl"
+   ],
+   "dc.publisher": [
+    "North-West University",
+    "Centre for Text Technology (CTexT)"
+   ],
+   "dc.source": [
+    "Based on documents from the South African government domain crawled from gov.za websites and collected from various language units."
+   ],
+   "dc.title": [
+    "NCHLT isiNdebele Text Corpora"
+   ],
+   "dc.type": [
+    "Data"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Monolingual text corpora: Unannotated"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.project": [
+    "NCHLT Text"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "isiNdebele"
+   ],
+   "dc.stratum": [
+    "Details provided in documentation."
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/318",
+  "title": "NCHLT isiZulu Morphological Decomposer",
+  "description": "Morphological decomposer developed during the NCHLT Text project.",
+  "url": "https://hdl.handle.net/20.500.12185/318",
+  "date_issued": "2014-05-30",
+  "languages": [
+   "zu"
+  ],
+  "resource_type": "tool",
+  "licence": "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode"
+   ],
+   "dc.contributor.author": [
+    "Martin Puttkammer",
+    "Martin Schlemmer"
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:18:38Z",
+    "2018-03-05T17:46:26Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:18:38Z",
+    "2018-03-05T17:46:26Z"
+   ],
+   "dc.date.issued": [
+    "2014-05-30"
+   ],
+   "dc.identifier.citation": [
+    "Eiselen, E.R. &amp; Puttkammer, M.J. 2014. Developing text resources for ten South African languages. (In Proceedings of the 9th International Conference on Language Resources and Evaluation, Reykjavik, Iceland. p. 3698-3703)"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/318"
+   ],
+   "dc.description": [
+    "Morphological decomposer developed during the NCHLT Text project."
+   ],
+   "dc.language.iso": [
+    "zul"
+   ],
+   "dc.publisher": [
+    "North-West University",
+    "Centre for Text Technology (CTexT)"
+   ],
+   "dc.title": [
+    "NCHLT isiZulu Morphological Decomposer"
+   ],
+   "dc.type": [
+    "Modules"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Morphological Parser/Decomposer"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.project": [
+    "NCHLT Text"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "isiZulu"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/332",
+  "title": "NCHLT Sesotho Annotated Text Corpora",
+  "description": "Lemmatised, part of speech tagged and morphologically analysed corpora developed during the NCHLT Text project.",
+  "url": "https://hdl.handle.net/20.500.12185/332",
+  "date_issued": "2014-05-30",
+  "languages": [
+   "st"
+  ],
+  "resource_type": "corpus",
+  "licence": "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode",
+  "doi": "",
+  "islrn": "384-256-807-951-3",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode"
+   ],
+   "dc.contributor.author": [
+    "Martin Puttkammer",
+    "Martin Schlemmer",
+    "Ruan Bekker"
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:25:43Z",
+    "2018-03-05T17:47:02Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:25:43Z",
+    "2018-03-05T17:47:02Z"
+   ],
+   "dc.date.issued": [
+    "2014-05-30"
+   ],
+   "dc.identifier.citation": [
+    "Eiselen, E.R. &amp; Puttkammer, M.J. 2014. Developing text resources for ten South African languages. (In Proceedings of the 9th International Conference on Language Resources and Evaluation, Reykjavik, Iceland. p. 3698-3703)"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/332"
+   ],
+   "dc.identifier.islrn": [
+    "384-256-807-951-3"
+   ],
+   "dc.description": [
+    "Lemmatised, part of speech tagged and morphologically analysed corpora developed during the NCHLT Text project."
+   ],
+   "dc.format.medium": [
+    "Token and annotation in separate columns",
+    "xls",
+    "LARA2"
+   ],
+   "dc.language.iso": [
+    "sot"
+   ],
+   "dc.publisher": [
+    "North-West University",
+    "Centre for Text Technology (CTexT)"
+   ],
+   "dc.source": [
+    "Based on documents from the South African government domain crawled from gov.za websites and collected from various language units."
+   ],
+   "dc.title": [
+    "NCHLT Sesotho Annotated Text Corpora"
+   ],
+   "dc.type": [
+    "Data"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Monolingual text corpora: Annotated"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.project": [
+    "NCHLT Text"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Sesotho"
+   ],
+   "dc.software.requirements": [
+    "Spreadsheet software required for xls versions; LARA2 required for LARA2 versions."
+   ],
+   "dc.stratum": [
+    "Details provided in documentation."
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/339",
+  "title": "NCHLT Setswana Lemmatiser",
+  "description": "Lemmatiser developed during the NCHLT Text project.\r\n\\n\\n\r\nAvailable in the Readme.txt - Input format: Text data (encoding: UTF8 without BOM), one lowercase token per line.\r\nOutput format: &quot;Token tab Lemma&quot;.",
+  "url": "https://hdl.handle.net/20.500.12185/339",
+  "date_issued": "2014-05-30",
+  "languages": [
+   "tn"
+  ],
+  "resource_type": "tool",
+  "licence": "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode"
+   ],
+   "dc.contributor.author": [
+    "Martin Puttkammer",
+    "Martin Schlemmer",
+    "Ruan Bekker"
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:18:37Z",
+    "2018-03-05T17:47:08Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:18:37Z",
+    "2018-03-05T17:47:08Z"
+   ],
+   "dc.date.issued": [
+    "2014-05-30"
+   ],
+   "dc.identifier.citation": [
+    "Eiselen, E.R. &amp; Puttkammer, M.J. 2014. Developing text resources for ten South African languages. (In Proceedings of the 9th International Conference on Language Resources and Evaluation, Reykjavik, Iceland. p. 3698-3703)"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/339"
+   ],
+   "dc.description": [
+    "Lemmatiser developed during the NCHLT Text project.\r\n\\n\\n\r\nAvailable in the Readme.txt - Input format: Text data (encoding: UTF8 without BOM), one lowercase token per line.\r\nOutput format: &quot;Token tab Lemma&quot;."
+   ],
+   "dc.language.iso": [
+    "tsn"
+   ],
+   "dc.publisher": [
+    "North-West University",
+    "Centre for Text Technology (CTexT)"
+   ],
+   "dc.title": [
+    "NCHLT Setswana Lemmatiser"
+   ],
+   "dc.type": [
+    "Modules"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Lemmatiser"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.project": [
+    "NCHLT Text"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Setswana"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/354",
+  "title": "NCHLT Tshivenda Lemmatiser",
+  "description": "Lemmatiser developed during the NCHLT Text project.\r\n\\n\\n\r\nAvailable in the Readme.txt - Input format: Text data (encoding: UTF8 without BOM), one lowercase token per line.\r\nOutput format: &quot;Token tab Lemma&quot;.",
+  "url": "https://hdl.handle.net/20.500.12185/354",
+  "date_issued": "2014-05-30",
+  "languages": [
+   "ve"
+  ],
+  "resource_type": "tool",
+  "licence": "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode"
+   ],
+   "dc.contributor.author": [
+    "Martin Puttkammer",
+    "Martin Schlemmer",
+    "Ruan Bekker"
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:18:38Z",
+    "2018-03-05T17:47:50Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:18:38Z",
+    "2018-03-05T17:47:50Z"
+   ],
+   "dc.date.issued": [
+    "2014-05-30"
+   ],
+   "dc.identifier.citation": [
+    "Eiselen, E.R. &amp; Puttkammer, M.J. 2014. Developing text resources for ten South African languages. (In Proceedings of the 9th International Conference on Language Resources and Evaluation, Reykjavik, Iceland. p. 3698-3703)"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/354"
+   ],
+   "dc.description": [
+    "Lemmatiser developed during the NCHLT Text project.\r\n\\n\\n\r\nAvailable in the Readme.txt - Input format: Text data (encoding: UTF8 without BOM), one lowercase token per line.\r\nOutput format: &quot;Token tab Lemma&quot;."
+   ],
+   "dc.language.iso": [
+    "ven"
+   ],
+   "dc.publisher": [
+    "North-West University",
+    "Centre for Text Technology (CTexT)"
+   ],
+   "dc.title": [
+    "NCHLT Tshivenda Lemmatiser"
+   ],
+   "dc.type": [
+    "Modules"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Lemmatiser"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.project": [
+    "NCHLT Text"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Tshivenda"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/367",
+  "title": "SADE Municipality Hotline IVR Prompts",
+  "description": "Audio and corresponding transcriptions for the SADE Municipality Hotline IVR prompts in English, Sesotho and isiZulu. The English SADE municipality hotline&apos;s prompts were translated (and recorded) in Sesotho and isiZulu. While the underlying recognition system is able to recognise Afrikaans, English, Sesotho and isiZulu speakers, pronouncing any of the South African municipality names, the interface language can also be customised to be Sesotho or isiZulu.",
+  "url": "https://hdl.handle.net/20.500.12185/367",
+  "date_issued": "2015-09-07",
+  "languages": [
+   "en",
+   "zu",
+   "st"
+  ],
+  "resource_type": "speech",
+  "licence": "Creative Commons Attribution 3.0 Unported License (CC BY 3.0): http://creativecommons.org/licenses/by/3.0/",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 3.0 Unported License (CC BY 3.0): http://creativecommons.org/licenses/by/3.0/"
+   ],
+   "dc.contributor.author": [
+    "Charl van Heerden",
+    "Marelie Davel"
+   ],
+   "dc.contributor.other": [
+    "Marelie H. Davel",
+    "Mpho Kgampe."
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:20:59Z",
+    "2018-03-05T17:48:08Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:20:59Z",
+    "2018-03-05T17:48:08Z"
+   ],
+   "dc.date.issued": [
+    "2015-09-07"
+   ],
+   "dc.identifier.citation": [
+    "Charl van Heerden, Marelie Davel and Etienne Barnard, &quot;Performance analysis of a multilingual directory enquiries application&quot;, in Proc. Annual Symp. Pattern Recognition Association of South Africa (PRASA), pp 258-263, Cape Town, South Africa, November 2014."
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/367"
+   ],
+   "dc.description": [
+    "Audio and corresponding transcriptions for the SADE Municipality Hotline IVR prompts in English, Sesotho and isiZulu. The English SADE municipality hotline&apos;s prompts were translated (and recorded) in Sesotho and isiZulu. While the underlying recognition system is able to recognise Afrikaans, English, Sesotho and isiZulu speakers, pronouncing any of the South African municipality names, the interface language can also be customised to be Sesotho or isiZulu."
+   ],
+   "dc.format.extent": [
+    "52.3 Mb (zipped)"
+   ],
+   "dc.format.medium": [
+    "Microsoft Wav files"
+   ],
+   "dc.format.size": [
+    "1133 audio wav files"
+   ],
+   "dc.language.iso": [
+    "eng",
+    "zul",
+    "sot"
+   ],
+   "dc.publisher": [
+    "North-West University",
+    "Molo Afrika Speech Technologies",
+    "IntSyst Labs CC"
+   ],
+   "dc.source": [
+    "Studio recordings"
+   ],
+   "dc.title": [
+    "SADE Municipality Hotline IVR Prompts"
+   ],
+   "dc.type": [
+    "Data"
+   ],
+   "dc.media.type": [
+    "Speech"
+   ],
+   "dc.media.category": [
+    "Multilingual speech corpora: annotated"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.project": [
+    "South African Directory Enquiry System"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "English",
+    "isiZulu",
+    "Sesotho"
+   ],
+   "dc.stratum": [
+    "No"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/368",
+  "title": "SADE v.1.0 Platform",
+  "description": "End-to-end directoy enquiries application (using Asterisk, UniMRPC and Kaldi). The municipality hotline example is implemented as an Asterisk Gateway Interface (AGI) script.",
+  "url": "https://hdl.handle.net/20.500.12185/368",
+  "date_issued": "2015-09-07",
+  "languages": [
+   "en"
+  ],
+  "resource_type": "tool",
+  "licence": "Creative Commons Attribution 3.0 Unported License (CC BY 3.0): http://creativecommons.org/licenses/by/3.0/",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 3.0 Unported License (CC BY 3.0): http://creativecommons.org/licenses/by/3.0/"
+   ],
+   "dc.contributor.author": [
+    "Charl van Heerden",
+    "J.W.F Thirion"
+   ],
+   "dc.contributor.other": [
+    "Marelie H. Davel",
+    "Willem D. Basson."
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:20:58Z",
+    "2018-03-05T17:48:09Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:20:58Z",
+    "2018-03-05T17:48:09Z"
+   ],
+   "dc.date.issued": [
+    "2015-09-07"
+   ],
+   "dc.identifier.citation": [
+    "Charl van Heerden, Marelie Davel and Etienne Barnard, &quot;Performance analysis of a multilingual directory enquiries application&quot;, in Proc. Annual Symp. Pattern Recognition Association of South Africa (PRASA), pp 258-263, Cape Town, South Africa, November 2014."
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/368"
+   ],
+   "dc.description": [
+    "End-to-end directoy enquiries application (using Asterisk, UniMRPC and Kaldi). The municipality hotline example is implemented as an Asterisk Gateway Interface (AGI) script."
+   ],
+   "dc.format.extent": [
+    "17.6 Mb (zipped)"
+   ],
+   "dc.language.iso": [
+    "eng"
+   ],
+   "dc.publisher": [
+    "North-West University",
+    "Molo Afrika Speech Technologies",
+    "IntSyst Labs CC"
+   ],
+   "dc.title": [
+    "SADE v.1.0 Platform"
+   ],
+   "dc.type": [
+    "Tools"
+   ],
+   "dc.media.type": [
+    "Speech"
+   ],
+   "dc.media.category": [
+    "Telephony applications"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.project": [
+    "South African Directory Enquiry System"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "English"
+   ],
+   "dc.software.requirements": [
+    "Asterisk",
+    "UniMRPC",
+    "Kaldi"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/377",
+  "title": "Siswati Genre Classification Corpus",
+  "description": "Contains training and testing data for Genre Classification for Siswati.",
+  "url": "https://hdl.handle.net/20.500.12185/377",
+  "date_issued": "2013-06-19",
+  "languages": [
+   "ss"
+  ],
+  "resource_type": "corpus",
+  "licence": "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode",
+  "doi": "",
+  "islrn": "718-674-341-027-9",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode"
+   ],
+   "dc.contributor.author": [
+    "Gerhard van Huyssteen",
+    "D.P. Snyman"
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:24:57Z",
+    "2018-03-05T17:48:17Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:24:57Z",
+    "2018-03-05T17:48:17Z"
+   ],
+   "dc.date.issued": [
+    "2013-06-19"
+   ],
+   "dc.identifier.citation": [
+    "Snyman, D., van Huyssteen, G. B., &amp; Daelemans, W. 2012. Cross-Lingual Genre Classification for Closely Related Languages. Proceedings of the 22nd Annual Symposium of the Pattern Recognition Association of South Africa. pp.132-137."
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/377"
+   ],
+   "dc.identifier.islrn": [
+    "718-674-341-027-9"
+   ],
+   "dc.description": [
+    "Contains training and testing data for Genre Classification for Siswati."
+   ],
+   "dc.format.extent": [
+    "1.3 Mb"
+   ],
+   "dc.format.medium": [
+    "UTF8",
+    "Running text"
+   ],
+   "dc.language.iso": [
+    "ssw"
+   ],
+   "dc.publisher": [
+    "Trifonius"
+   ],
+   "dc.title": [
+    "Siswati Genre Classification Corpus"
+   ],
+   "dc.type": [
+    "Data"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Monolingual text corpora: Unannotated"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Siswati"
+   ],
+   "dc.stratum": [
+    "Each genre consists of 100% text of that type: Drama, Prose, Poetry, Non-fiction neutral, Non-fiction Subjective, and Non-Fiction Objective"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/388",
+  "title": "Xitsonga Genre Classification Corpus",
+  "description": "Contains training and testing data for Genre Classification for Xitsonga.",
+  "url": "https://hdl.handle.net/20.500.12185/388",
+  "date_issued": "2013-06-19",
+  "languages": [
+   "ts"
+  ],
+  "resource_type": "corpus",
+  "licence": "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode",
+  "doi": "",
+  "islrn": "210-849-527-713-3",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode"
+   ],
+   "dc.contributor.author": [
+    "Gerhard van Huyssteen",
+    "D.P. Snyman"
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:24:59Z",
+    "2018-03-05T17:49:05Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:24:59Z",
+    "2018-03-05T17:49:05Z"
+   ],
+   "dc.date.issued": [
+    "2013-06-19"
+   ],
+   "dc.identifier.citation": [
+    "Snyman, D., van Huyssteen, G. B., &amp; Daelemans, W. 2012. Cross-Lingual Genre Classification for Closely Related Languages. Proceedings of the 22nd Annual Symposium of the Pattern Recognition Association of South Africa. pp.132-137."
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/388"
+   ],
+   "dc.identifier.islrn": [
+    "210-849-527-713-3"
+   ],
+   "dc.description": [
+    "Contains training and testing data for Genre Classification for Xitsonga."
+   ],
+   "dc.format.extent": [
+    "1.4 Mb"
+   ],
+   "dc.format.medium": [
+    "UTF8",
+    "Running text"
+   ],
+   "dc.language.iso": [
+    "tso"
+   ],
+   "dc.publisher": [
+    "Trifonius"
+   ],
+   "dc.title": [
+    "Xitsonga Genre Classification Corpus"
+   ],
+   "dc.type": [
+    "Data"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Monolingual text corpora: Unannotated"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Xitsonga"
+   ],
+   "dc.stratum": [
+    "Each genre consists of 100% text of that type: Drama, Prose, Poetry, Non-fiction neutral, Non-fiction Subjective, and Non-Fiction Objective"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/396",
+  "title": "Autshumato Afrikaans-English Translation Memory",
+  "description": "Translation memory from Afrikaans to English (EN-GB), in the government domain for use in the Autshumato ITE application.",
+  "url": "https://hdl.handle.net/20.500.12185/396",
+  "date_issued": "2013-06-19",
+  "languages": [
+   "af",
+   "en"
+  ],
+  "resource_type": "corpus",
+  "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 2.5 South Africa: http://creativecommons.org/licenses/by-nc-sa/2.5/za/",
+  "doi": "",
+  "islrn": "655-909-445-586-5",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution-NonCommercial-ShareAlike 2.5 South Africa: http://creativecommons.org/licenses/by-nc-sa/2.5/za/"
+   ],
+   "dc.contributor.author": [
+    "Cindy McKellar",
+    "Marissa Griesel",
+    "Handré Groenewald"
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:25:02Z",
+    "2018-03-05T17:49:14Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:25:02Z",
+    "2018-03-05T17:49:14Z"
+   ],
+   "dc.date.issued": [
+    "2013-06-19"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/396"
+   ],
+   "dc.identifier.islrn": [
+    "655-909-445-586-5"
+   ],
+   "dc.description": [
+    "Translation memory from Afrikaans to English (EN-GB), in the government domain for use in the Autshumato ITE application."
+   ],
+   "dc.format.extent": [
+    "6.9 Mb"
+   ],
+   "dc.format.medium": [
+    "UTF8",
+    "XML",
+    "TMX"
+   ],
+   "dc.format.size": [
+    "359 817 translation units (tokens)"
+   ],
+   "dc.language.iso": [
+    "afr",
+    "eng"
+   ],
+   "dc.publisher": [
+    "North-West University",
+    "Centre for Text Technology (CTexT)"
+   ],
+   "dc.source": [
+    "Government Documents"
+   ],
+   "dc.title": [
+    "Autshumato Afrikaans-English Translation Memory"
+   ],
+   "dc.type": [
+    "Data"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Translation Memory"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.project": [
+    "Autshumato"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Afrikaans",
+    "English"
+   ],
+   "dc.software.requirements": [
+    "Translate toolkit",
+    "XML Editor"
+   ],
+   "dc.stratum": [
+    "100% government domainGovernment websites, reports and newsletters (South African Government)"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/415",
+  "title": "Autshumato TMS",
+  "description": "Terminology Management System. Web application used by Terminologists and Administrators to capture, edit and export terminology.",
+  "url": "https://hdl.handle.net/20.500.12185/415",
+  "date_issued": "2013-06-19",
+  "languages": [
+   "af",
+   "en",
+   "nr",
+   "xh",
+   "zu",
+   "st",
+   "nso",
+   "tn",
+   "ss",
+   "ve",
+   "ts"
+  ],
+  "resource_type": "tool",
+  "licence": "Apache License Version 2: http://www.apache.org/licenses/LICENSE-2.0.html",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 2,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Apache License Version 2: http://www.apache.org/licenses/LICENSE-2.0.html"
+   ],
+   "dc.contributor.author": [
+    "Martin Schlemmer",
+    "Wildrich Fourie",
+    "Werner Liebenberg",
+    "Ismail Lavangee"
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:24:55Z",
+    "2018-03-05T17:50:27Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:24:55Z",
+    "2018-03-05T17:50:27Z"
+   ],
+   "dc.date.issued": [
+    "2013-06-19"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/415"
+   ],
+   "dc.description": [
+    "Terminology Management System. Web application used by Terminologists and Administrators to capture, edit and export terminology."
+   ],
+   "dc.format.extent": [
+    "108.09 Mb"
+   ],
+   "dc.language.iso": [
+    "afr",
+    "eng",
+    "nbl",
+    "xho",
+    "zul",
+    "sot",
+    "nso",
+    "tsn",
+    "ssw",
+    "ven",
+    "tso"
+   ],
+   "dc.publisher": [
+    "North-West University",
+    "Centre for Text Technology (CTexT)"
+   ],
+   "dc.title": [
+    "Autshumato TMS"
+   ],
+   "dc.type": [
+    "Applications"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.version": [
+    "2"
+   ],
+   "dc.project": [
+    "Autshumato"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Afrikaans",
+    "English",
+    "isiNdebele",
+    "isiXhosa",
+    "isiZulu",
+    "Sesotho sa Leboa (Sepedi)",
+    "Setswana",
+    "Sesotho",
+    "Siswati",
+    "Tshivenda",
+    "Xitsonga"
+   ],
+   "dc.software.requirements": [
+    "Java Runtime Environment (6.0.26+)",
+    "Tomcat (5 or later)",
+    "PostgreSQL (8 or later)"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/416",
+  "title": "Autshumato TMX Integrator",
+  "description": "Utility to merge multiple translation memories over a network using Subversion",
+  "url": "https://hdl.handle.net/20.500.12185/416",
+  "date_issued": "2013-06-20",
+  "languages": [
+   "af",
+   "en",
+   "nr",
+   "xh",
+   "zu",
+   "st",
+   "nso",
+   "tn",
+   "ss",
+   "ve",
+   "ts"
+  ],
+  "resource_type": "tool",
+  "licence": "GNU GPL version 2 (or later): https://www.gnu.org/licenses/gpl-2.0.html",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "GNU GPL version 2 (or later): https://www.gnu.org/licenses/gpl-2.0.html"
+   ],
+   "dc.contributor.author": [
+    "Martin Schlemmer",
+    "Wildrich Fourie"
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:25:06Z",
+    "2018-03-05T17:50:28Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:25:06Z",
+    "2018-03-05T17:50:28Z"
+   ],
+   "dc.date.issued": [
+    "2013-06-20"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/416"
+   ],
+   "dc.description": [
+    "Utility to merge multiple translation memories over a network using Subversion"
+   ],
+   "dc.format.extent": [
+    "1.84 Mb"
+   ],
+   "dc.language.iso": [
+    "afr",
+    "eng",
+    "nbl",
+    "xho",
+    "zul",
+    "sot",
+    "nso",
+    "tsn",
+    "ssw",
+    "ven",
+    "tso"
+   ],
+   "dc.publisher": [
+    "North-West University",
+    "Centre for Text Technology (CTexT)"
+   ],
+   "dc.title": [
+    "Autshumato TMX Integrator"
+   ],
+   "dc.type": [
+    "Tools"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.version": [
+    "1.0.0"
+   ],
+   "dc.project": [
+    "Autshumato"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Afrikaans",
+    "English",
+    "isiNdebele",
+    "isiXhosa",
+    "isiZulu",
+    "Sesotho sa Leboa (Sepedi)",
+    "Setswana",
+    "Sesotho",
+    "Siswati",
+    "Tshivenda",
+    "Xitsonga"
+   ],
+   "dc.software.requirements": [
+    "Java Runtime Environment (6.0.26+)",
+    "VisualSVN 2.0.8+"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/426",
+  "title": "isiNdebele Genre Classification Corpus",
+  "description": "Contains training and testing data for Genre Classification for isiNdebele.",
+  "url": "https://hdl.handle.net/20.500.12185/426",
+  "date_issued": "2013-06-19",
+  "languages": [
+   "nr"
+  ],
+  "resource_type": "corpus",
+  "licence": "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode",
+  "doi": "",
+  "islrn": "248-916-003-745-6",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode"
+   ],
+   "dc.contributor.author": [
+    "Gerhard van Huyssteen",
+    "D.P. Snyman"
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:24:57Z",
+    "2018-03-05T17:50:55Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:24:57Z",
+    "2018-03-05T17:50:55Z"
+   ],
+   "dc.date.issued": [
+    "2013-06-19"
+   ],
+   "dc.identifier.citation": [
+    "Snyman, D., van Huyssteen, G. B., &amp; Daelemans, W. 2012. Cross-Lingual Genre Classification for Closely Related Languages. Proceedings of the 22nd Annual Symposium of the Pattern Recognition Association of South Africa. pp.132-137."
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/426"
+   ],
+   "dc.identifier.islrn": [
+    "248-916-003-745-6"
+   ],
+   "dc.description": [
+    "Contains training and testing data for Genre Classification for isiNdebele."
+   ],
+   "dc.format.extent": [
+    "1.3 Mb"
+   ],
+   "dc.format.medium": [
+    "UTF8",
+    "Running text"
+   ],
+   "dc.language.iso": [
+    "nbl"
+   ],
+   "dc.publisher": [
+    "Trifonius"
+   ],
+   "dc.title": [
+    "isiNdebele Genre Classification Corpus"
+   ],
+   "dc.type": [
+    "Data"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Monolingual text corpora: Unannotated"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "isiNdebele"
+   ],
+   "dc.stratum": [
+    "Each genre consists of 100% text of that type: Drama, Prose, Poetry, Non-fiction neutral, Non-fiction Subjective, and Non-Fiction Objective"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/432",
+  "title": "Lara2",
+  "description": "Tool for annotating texts with lemma, part of speech and morphological analysis information",
+  "url": "https://hdl.handle.net/20.500.12185/432",
+  "date_issued": "2014-05-30",
+  "languages": [
+   "af",
+   "nr",
+   "xh",
+   "zu",
+   "st",
+   "nso",
+   "tn",
+   "ss",
+   "ve",
+   "ts"
+  ],
+  "resource_type": "tool",
+  "licence": "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode"
+   ],
+   "dc.contributor.author": [
+    "Martin Puttkammer",
+    "Martin Schlemmer"
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:25:57Z",
+    "2018-03-05T17:51:12Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:25:57Z",
+    "2018-03-05T17:51:12Z"
+   ],
+   "dc.date.issued": [
+    "2014-05-30"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/432"
+   ],
+   "dc.description": [
+    "Tool for annotating texts with lemma, part of speech and morphological analysis information"
+   ],
+   "dc.language.iso": [
+    "afr",
+    "nbl",
+    "xho",
+    "zul",
+    "sot",
+    "nso",
+    "tsn",
+    "ssw",
+    "ven",
+    "tso"
+   ],
+   "dc.publisher": [
+    "North-West University",
+    "Centre for Text Technology (CTexT)"
+   ],
+   "dc.title": [
+    "Lara2"
+   ],
+   "dc.type": [
+    "Tools"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.version": [
+    "1.4.22101"
+   ],
+   "dc.project": [
+    "NCHLT Text"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Afrikaans",
+    "isiNdebele",
+    "isiXhosa",
+    "isiZulu",
+    "Sesotho sa Leboa (Sepedi)",
+    "Setswana",
+    "Sesotho",
+    "Siswati",
+    "Tshivenda",
+    "Xitsonga"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/451",
+  "title": "Lwazi II Setswana TTS Corpus",
+  "description": "Orthographic and phonemically aligned transcriptions.",
+  "url": "https://hdl.handle.net/20.500.12185/451",
+  "date_issued": "2015-11-20",
+  "languages": [
+   "tn"
+  ],
+  "resource_type": "speech",
+  "licence": "Creative Commons Attribution Non-Commercial No-Derivatives 3.0 South Africa license: https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "doi": "",
+  "islrn": "977-713-789-932-1",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution Non-Commercial No-Derivatives 3.0 South Africa license: https://creativecommons.org/licenses/by-nc-nd/3.0/"
+   ],
+   "dc.contributor.author": [
+    "Daniel van Niekerk",
+    "Georg Schlünz"
+   ],
+   "dc.contributor.other": [
+    "Marelie Davel",
+    "Etienne Barnard",
+    "Charl van Heerden",
+    "Karen Calteaux",
+    "Febe de Wet",
+    "Carmen Moors",
+    "Bryan McAlister",
+    "Aditi Sharma Grover",
+    "Tebogo Reid."
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:22:02Z",
+    "2018-03-05T17:54:11Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:22:02Z",
+    "2018-03-05T17:54:11Z"
+   ],
+   "dc.date.issued": [
+    "2015-11-20"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/451"
+   ],
+   "dc.identifier.islrn": [
+    "977-713-789-932-1"
+   ],
+   "dc.description": [
+    "Orthographic and phonemically aligned transcriptions."
+   ],
+   "dc.format.extent": [
+    "273 Mb (zipped)"
+   ],
+   "dc.format.size": [
+    "2332 wav files with corresponding transcriptions."
+   ],
+   "dc.language.iso": [
+    "tsn"
+   ],
+   "dc.publisher": [
+    "Meraka Institute, CSIR",
+    "North-West University"
+   ],
+   "dc.source": [
+    "Books",
+    "Government Documents",
+    "Periodicals",
+    "Web"
+   ],
+   "dc.title": [
+    "Lwazi II Setswana TTS Corpus"
+   ],
+   "dc.type": [
+    "Data"
+   ],
+   "dc.media.type": [
+    "Speech"
+   ],
+   "dc.media.category": [
+    "Monolingual speech corpora: Annotated"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.project": [
+    "Lwazi II"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Setswana"
+   ],
+   "dc.stratum": [
+    "Phonetically balanced sentences were chosen to ensure adequate phone coverage, from the reference texts"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/454",
+  "title": "Lwazi II Tshivenda TTS Corpus",
+  "description": "Orthographic and phonemically aligned transcriptions.",
+  "url": "https://hdl.handle.net/20.500.12185/454",
+  "date_issued": "2015-11-20",
+  "languages": [
+   "ve"
+  ],
+  "resource_type": "speech",
+  "licence": "Creative Commons Attribution Non-Commercial No-Derivatives 3.0 South Africa license: https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "doi": "",
+  "islrn": "642-435-220-016-2",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution Non-Commercial No-Derivatives 3.0 South Africa license: https://creativecommons.org/licenses/by-nc-nd/3.0/"
+   ],
+   "dc.contributor.author": [
+    "Daniel van Niekerk",
+    "Georg Schlünz"
+   ],
+   "dc.contributor.other": [
+    "Marelie Davel",
+    "Etienne Barnard",
+    "Charl van Heerden",
+    "Karen Calteaux",
+    "Febe de Wet",
+    "Carmen Moors",
+    "Bryan McAlister",
+    "Aditi Sharma Grover",
+    "Tebogo Reid."
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:22:19Z",
+    "2018-03-05T17:54:36Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:22:19Z",
+    "2018-03-05T17:54:36Z"
+   ],
+   "dc.date.issued": [
+    "2015-11-20"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/454"
+   ],
+   "dc.identifier.islrn": [
+    "642-435-220-016-2"
+   ],
+   "dc.description": [
+    "Orthographic and phonemically aligned transcriptions."
+   ],
+   "dc.format.extent": [
+    "130 Mb (zipped)"
+   ],
+   "dc.format.size": [
+    "1000 wav files with corresponding transcriptions."
+   ],
+   "dc.language.iso": [
+    "ven"
+   ],
+   "dc.publisher": [
+    "Meraka Institute, CSIR",
+    "North-West University"
+   ],
+   "dc.source": [
+    "Books",
+    "Government Documents",
+    "Periodicals",
+    "Web"
+   ],
+   "dc.title": [
+    "Lwazi II Tshivenda TTS Corpus"
+   ],
+   "dc.type": [
+    "Data"
+   ],
+   "dc.media.type": [
+    "Speech"
+   ],
+   "dc.media.category": [
+    "Monolingual speech corpora: Annotated"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.project": [
+    "Lwazi II"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Tshivenda"
+   ],
+   "dc.stratum": [
+    "Phonetically balanced sentences were chosen to ensure adequate phone coverage, from the reference texts"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/455",
+  "title": "African Speech Technology Coloured-English Speech Corpus",
+  "description": "African Speech Technology speech and transcription data for the Coloured English database.  The &quot;speech&quot; directory contains English speech as spoken by South African Coloured speakers.",
+  "url": "https://hdl.handle.net/20.500.12185/455",
+  "date_issued": "2014-12-11",
+  "languages": [
+   "en"
+  ],
+  "resource_type": "speech",
+  "licence": "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode",
+  "doi": "",
+  "islrn": "257-448-320-620-6",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode"
+   ],
+   "dc.contributor.author": [
+    "CatchWord Language and Speech Technologies (Pty) Ltd"
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:20:43Z",
+    "2018-03-05T17:54:55Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:20:43Z",
+    "2018-03-05T17:54:55Z"
+   ],
+   "dc.date.issued": [
+    "2014-12-11"
+   ],
+   "dc.identifier.citation": [
+    "Roux, J. C.,  Louw, P. H., &amp; Niesler, T. R. 2004. The African Speech Technology project: An assessment. In Proceedings of LREC, Lisbon, Portugal, 2004. pp. 93–96."
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/455"
+   ],
+   "dc.identifier.islrn": [
+    "257-448-320-620-6"
+   ],
+   "dc.description": [
+    "African Speech Technology speech and transcription data for the Coloured English database.  The &quot;speech&quot; directory contains English speech as spoken by South African Coloured speakers."
+   ],
+   "dc.format.extent": [
+    "364 Mb (zipped)"
+   ],
+   "dc.format.medium": [
+    "UTF8",
+    "16 kHz",
+    "16 bit",
+    "*.alaw",
+    "*.TextGrid",
+    "*.lab",
+    "*.t02"
+   ],
+   "dc.format.size": [
+    "0.28875"
+   ],
+   "dc.language.iso": [
+    "eng"
+   ],
+   "dc.publisher": [
+    "North-West University",
+    "Stellenbosch University",
+    "University of Transkei",
+    "University of Free State (Qwa-Qwa campus)",
+    "Rhodes University",
+    "University of KwaZulu-Natal",
+    "University of Western Cape"
+   ],
+   "dc.source": [
+    "Telephone speech"
+   ],
+   "dc.title": [
+    "African Speech Technology Coloured-English Speech Corpus"
+   ],
+   "dc.type": [
+    "Data"
+   ],
+   "dc.media.type": [
+    "Speech"
+   ],
+   "dc.media.category": [
+    "Monolingual speech corpora: Annotated"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.project": [
+    "African Speech Technology"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "English"
+   ],
+   "dc.software.requirements": [
+    "Audacity"
+   ],
+   "dc.stratum": [
+    "Details in: Louw, P.H. Roux, J.C. &amp; Botha, E.C. 2001.  Telephone speech databases:  Corpus design and contents. In Proceedings of Eurospeech 2001, Aalborg. pp. 2005-2058."
+   ],
+   "dc.database": [
+    "Monolingual Speech Corpora: Annotated"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/470",
+  "title": "Lwazi Sesotho ASR corpus",
+  "description": "Complete audio recordings and orthographic transcriptions used for Lwazi speech recognition systems.",
+  "url": "https://hdl.handle.net/20.500.12185/470",
+  "date_issued": "2013-04-02",
+  "languages": [
+   "st"
+  ],
+  "resource_type": "speech",
+  "licence": "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode",
+  "doi": "",
+  "islrn": "536-390-452-279-2",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 2.5 South Africa License: http://creativecommons.org/licenses/by/2.5/za/legalcode"
+   ],
+   "dc.contributor.author": [
+    "Charl van Heerden",
+    "Etienne Barnard",
+    "Jaco Badenhorst",
+    "Marelie Davel"
+   ],
+   "dc.date.accessioned": [
+    "2018-02-05T20:24:05Z",
+    "2018-03-05T17:57:29Z"
+   ],
+   "dc.date.available": [
+    "2018-02-05T20:24:05Z",
+    "2018-03-05T17:57:29Z"
+   ],
+   "dc.date.issued": [
+    "2013-04-02"
+   ],
+   "dc.identifier.citation": [
+    "E. Barnard, M. Davel and C. van Heerden, &quot;ASR Corpus Design for Resource-Scarce Languages,&quot; in Proceedings of the 10th Annual Conference of the International Speech Communication Association (Interspeech), Brighton, United Kingdom, September 2009, pp. 2847-2850."
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/470"
+   ],
+   "dc.identifier.islrn": [
+    "536-390-452-279-2"
+   ],
+   "dc.description": [
+    "Complete audio recordings and orthographic transcriptions used for Lwazi speech recognition systems."
+   ],
+   "dc.format.extent": [
+    "430 Mb (unzipped)"
+   ],
+   "dc.format.medium": [
+    "Transcriptions:  a) One utterance per file b) ANSI (Unicode) c) txt Audio:  a) 8 KHz b) 16-bit c) 1 Channel; telephone d) wav"
+   ],
+   "dc.format.size": [
+    "7:08:45"
+   ],
+   "dc.language.iso": [
+    "sot"
+   ],
+   "dc.publisher": [
+    "Meraka Institute, CSIR"
+   ],
+   "dc.source": [
+    "Books",
+    "Government Documents",
+    "Periodicals",
+    "Web"
+   ],
+   "dc.title": [
+    "Lwazi Sesotho ASR corpus"
+   ],
+   "dc.type": [
+    "Data"
+   ],
+   "dc.media.type": [
+    "Speech"
+   ],
+   "dc.media.category": [
+    "Monolingual speech corpora: Annotated"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.project": [
+    "Lwazi"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Sesotho"
+   ],
+   "dc.stratum": [
+    "202 speakers (~14 elicited utterances, ~16 phonetically balanced read sentences)."
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/487",
+  "title": "Setswana multi-speaker TTS corpus",
+  "description": "The aim of this corpus was to investigate the implementation of a high-quality TTS system using multiple voices recorded using a low-cost process (i.e. using non-professional volunteers and informal recording environments).",
+  "url": "https://hdl.handle.net/20.500.12185/487",
+  "date_issued": "2018-02-28",
+  "languages": [
+   "tn"
+  ],
+  "resource_type": "speech",
+  "licence": "Attribution-ShareAlike 4.0 International License",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 0,
+  "access_status": "metadata.only",
+  "fields": {
+   "dc.rights.license": [
+    "Attribution-ShareAlike 4.0 International License"
+   ],
+   "dc.date.accessioned": [
+    "2019-02-01T05:49:35Z"
+   ],
+   "dc.date.available": [
+    "2019-02-01T05:49:35Z"
+   ],
+   "dc.date.issued": [
+    "2018-02-28"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/487"
+   ],
+   "dc.description": [
+    "The aim of this corpus was to investigate the implementation of a high-quality TTS system using multiple voices recorded using a low-cost process (i.e. using non-professional volunteers and informal recording environments)."
+   ],
+   "dc.format.extent": [
+    "400MB"
+   ],
+   "dc.format.size": [
+    "1518 In-language utterances, 83.73 minutes, 724 English utterances, 31.28 minutes"
+   ],
+   "dc.language.iso": [
+    "tsn"
+   ],
+   "dc.publisher": [
+    "MuST, NWU"
+   ],
+   "dc.subject": [
+    "TTS",
+    "Text-to-speech",
+    "Under-resourced languages"
+   ],
+   "dc.title": [
+    "Setswana multi-speaker TTS corpus"
+   ],
+   "dc.type": [
+    "Data"
+   ],
+   "dc.media.type": [
+    "Speech"
+   ],
+   "dc.media.category": [
+    "Speech corpora"
+   ],
+   "dc.version": [
+    "v1.0"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Setswana"
+   ],
+   "dc.stratum": [
+    "Age: 19-30, female"
+   ],
+   "dc.database": [
+    "Multilingual : Annotated : Aligned"
+   ],
+   "local.collection.primary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/507",
+  "title": "Afrikaans text unit identification data",
+  "description": "This dataset was developed during a masters degree and used in the development of a text unit identifier capable of tagging sentences, named-entities, words, abbreviations and punctuation in Afrikaans text.\r\nThe dataset consists of 39,762 tokens, containing 3,294 named entities in 1,581 sentences. The data was manually annotated by the author and verified by an independent linguist according to the tagset developed during the same study. Details on the annotation and tagset used are available in the publication mentioned above in (2). The data is also presented in CoNNL-2002 format (Sang, E. F., &amp; De Meulder, F. (2003). Introduction to the CoNLL-2003 shared task: Language-independent named entity recognition. Available at: https://www.aclweb.org/anthology/W02-2024).",
+  "url": "https://hdl.handle.net/20.500.12185/507",
+  "date_issued": "2006",
+  "languages": [
+   "af"
+  ],
+  "resource_type": "corpus",
+  "licence": "Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/"
+   ],
+   "dc.contributor.author": [
+    "Puttkammer, Martin"
+   ],
+   "dc.date.accessioned": [
+    "2019-04-15T14:05:43Z"
+   ],
+   "dc.date.available": [
+    "2019-04-15T14:05:43Z"
+   ],
+   "dc.date.issued": [
+    "2006"
+   ],
+   "dc.identifier.citation": [
+    "Puttkammer, M.J. 2006. Outomatiese Afrikaanse tekseenheididentifisering. Potchefstroom: North-West University. (Dissertation - MA)."
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/507"
+   ],
+   "dc.description": [
+    "This dataset was developed during a masters degree and used in the development of a text unit identifier capable of tagging sentences, named-entities, words, abbreviations and punctuation in Afrikaans text.\r\nThe dataset consists of 39,762 tokens, containing 3,294 named entities in 1,581 sentences. The data was manually annotated by the author and verified by an independent linguist according to the tagset developed during the same study. Details on the annotation and tagset used are available in the publication mentioned above in (2). The data is also presented in CoNNL-2002 format (Sang, E. F., &amp; De Meulder, F. (2003). Introduction to the CoNLL-2003 shared task: Language-independent named entity recognition. Available at: https://www.aclweb.org/anthology/W02-2024)."
+   ],
+   "dc.format": [
+    ".txt"
+   ],
+   "dc.format.extent": [
+    "39,762 tokens"
+   ],
+   "dc.format.medium": [
+    "N/A"
+   ],
+   "dc.format.size": [
+    "195,324 bytes (zipped)"
+   ],
+   "dc.language.iso": [
+    "afr"
+   ],
+   "dc.publisher": [
+    "Centre for Text Technology, North-West University"
+   ],
+   "dc.subject": [
+    "Afrikaans",
+    "Tokenisation",
+    "Sentence recognition",
+    "Named entity recognition",
+    "sentence",
+    "named-entity",
+    "word",
+    "token"
+   ],
+   "dc.title": [
+    "Afrikaans text unit identification data"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Monolingual text corpus: annotated"
+   ],
+   "dc.version": [
+    "1.0"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Afrikaans"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ],
+   "local.url": [
+    "http://humanities.nwu.ac.za/ctext"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/516",
+  "title": "NCHLT Tshivenda Auxiliary Speech Corpus",
+  "description": "The corpus contains orthographically transcribed broadband speech in each of South Africa&apos;s eleven official languages. Transcriptions are provided in XML format.",
+  "url": "https://hdl.handle.net/20.500.12185/516",
+  "date_issued": "2019-06-01",
+  "languages": [
+   "ve"
+  ],
+  "resource_type": "speech",
+  "licence": "Creative Commons Attribution 3.0 Unported (CC BY 3.0): https://creativecommons.org/licenses/by/3.0/legalcode",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 2,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 3.0 Unported (CC BY 3.0): https://creativecommons.org/licenses/by/3.0/legalcode"
+   ],
+   "dc.contributor.author": [
+    "Febe de Wet",
+    "Laura Martinus",
+    "Jaco Badenhorst"
+   ],
+   "dc.contributor.other": [
+    "Charl van Heerder",
+    "Etienne Barnard",
+    "Marelie Davel",
+    "Alta de Waal"
+   ],
+   "dc.date.accessioned": [
+    "2019-07-17T06:57:21Z"
+   ],
+   "dc.date.available": [
+    "2019-07-17T06:57:21Z"
+   ],
+   "dc.date.issued": [
+    "2019-06-01"
+   ],
+   "dc.identifier.citation": [
+    "Jaco Badenhorst, Laura Martinus and Febe de Wet, &quot;BLSTM harvesting of auxiliary NCHLT speech data&quot;, In Proceedings of SAUPEC/ROBMECH/PRASA 2019, Bloemfontein, South Africa, January 2019.",
+    "Etienne Barnard, Marelie H. Davel, Charl van Heerden, Febe de Wet and Jaco Badenhorst, &quot;The NCHLT Speech Corpus of the South African languages&quot;, In Proc. 4th International Workshop on Spoken Language Technologies for Under-resourced Languages (SLTU), St Petersburg, Russia, May 2014.",
+    "Charl van Heerden, Marelie H. Davel and Etienne Barnard, &quot;The semi-automated creation of stratified speech corpora&quot;, In Proc. Pattern Recognition Association of South Africa annual symposium (PRASA), Johannesburg, South Africa, Dec 2013, pp. 115-119.",
+    "N.J. de Vries, M.H. Davel, J. Badenhorst, W.D. Basson, F. de Wet, E. Barnard and A. de Waal, &quot;A smartphone-based ASR data collection tool for under-resourced languages&quot;, Speech Communication, Volume 56, January 2014, pp. 119-131.",
+    "Marelie H. Davel, Charl van Heerden, and Etienne Barnard, &quot;Validating Smartphone-Collected Speech Corpora&quot;, in In Proc. 3rd International Workshop on Spoken Language Technologies for Under-resourced Languages (SLTU), Cape Town, South Africa, May 2012, pp. 68-75.",
+    "C van Heerden, M.H. Davel and E. Barnard, &quot;Medium-Vocabulary Speech Recognition for Under-Resourced Languages&quot;, in In Proc. 3rd International Workshop on Spoken Language Technologies for Under-resourced Languages (SLTU), Cape Town, South Africa, May 2012, pp. 146-151.",
+    "J. Badenhorst, A. De Waal and F. de Wet, &quot;Quality measurements for mobile data collection in the developing world&quot;, in In Proc. 3rd International Workshop on Spoken Language Technologies for Under-resourced Languages (SLTU), Cape Town, South Africa, May 2012, pp. 139-145."
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/516"
+   ],
+   "dc.description": [
+    "The corpus contains orthographically transcribed broadband speech in each of South Africa&apos;s eleven official languages. Transcriptions are provided in XML format."
+   ],
+   "dc.format.extent": [
+    "Aux 1: 94:07:16 Aux 2: 55:10:59"
+   ],
+   "dc.format.medium": [
+    "N/A"
+   ],
+   "dc.format.size": [
+    "Aux 1: 7.29 GB, Aux 2: 4.14 GB"
+   ],
+   "dc.language.iso": [
+    "ven"
+   ],
+   "dc.publisher": [
+    "CSIR Meraka Institute",
+    "North-West University"
+   ],
+   "dc.subject": [
+    "Tshivenḓa",
+    "Speech corpora",
+    "Transcribed"
+   ],
+   "dc.title": [
+    "NCHLT Tshivenda Auxiliary Speech Corpus"
+   ],
+   "dc.media.type": [
+    "Speech"
+   ],
+   "dc.media.category": [
+    "Annotated Monolingual Speech Corpus"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.project": [
+    "NCHLT Speech"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Tshivenda"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/517",
+  "title": "NCHLT isiZulu Auxiliary Speech Corpus",
+  "description": "The corpus contains orthographically transcribed broadband speech in each of South Africa&apos;s eleven official languages. Transcriptions are provided in XML format.",
+  "url": "https://hdl.handle.net/20.500.12185/517",
+  "date_issued": "2019-06-01",
+  "languages": [
+   "zu"
+  ],
+  "resource_type": "speech",
+  "licence": "Creative Commons Attribution 3.0 Unported (CC BY 3.0): https://creativecommons.org/licenses/by/3.0/legalcode",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 2,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 3.0 Unported (CC BY 3.0): https://creativecommons.org/licenses/by/3.0/legalcode"
+   ],
+   "dc.contributor.author": [
+    "Febe de Wet",
+    "Laura Martinus",
+    "Jaco Badenhorst"
+   ],
+   "dc.contributor.other": [
+    "Charl van Heerder",
+    "Etienne Barnard",
+    "Marelie Davel",
+    "Alta de Waal"
+   ],
+   "dc.date.accessioned": [
+    "2019-07-17T07:14:57Z"
+   ],
+   "dc.date.available": [
+    "2019-07-17T07:14:57Z"
+   ],
+   "dc.date.issued": [
+    "2019-06-01"
+   ],
+   "dc.identifier.citation": [
+    "Jaco Badenhorst, Laura Martinus and Febe de Wet, &quot;BLSTM harvesting of auxiliary NCHLT speech data&quot;, In Proceedings of SAUPEC/ROBMECH/PRASA 2019, Bloemfontein, South Africa, January 2019.",
+    "Etienne Barnard, Marelie H. Davel, Charl van Heerden, Febe de Wet and Jaco Badenhorst, &quot;The NCHLT Speech Corpus of the South African languages&quot;, In Proc. 4th International Workshop on Spoken Language Technologies for Under-resourced Languages (SLTU), St Petersburg, Russia, May 2014.",
+    "Charl van Heerden, Marelie H. Davel and Etienne Barnard, &quot;The semi-automated creation of stratified speech corpora&quot;, In Proc. Pattern Recognition Association of South Africa annual symposium (PRASA), Johannesburg, South Africa, Dec 2013, pp. 115-119.",
+    "N.J. de Vries, M.H. Davel, J. Badenhorst, W.D. Basson, F. de Wet, E. Barnard and A. de Waal, &quot;A smartphone-based ASR data collection tool for under-resourced languages&quot;, Speech Communication, Volume 56, January 2014, pp. 119-131.",
+    "Marelie H. Davel, Charl van Heerden, and Etienne Barnard, &quot;Validating Smartphone-Collected Speech Corpora&quot;, in In Proc. 3rd International Workshop on Spoken Language Technologies for Under-resourced Languages (SLTU), Cape Town, South Africa, May 2012, pp. 68-75.",
+    "C van Heerden, M.H. Davel and E. Barnard, &quot;Medium-Vocabulary Speech Recognition for Under-Resourced Languages&quot;, in In Proc. 3rd International Workshop on Spoken Language Technologies for Under-resourced Languages (SLTU), Cape Town, South Africa, May 2012, pp. 146-151.",
+    "J. Badenhorst, A. De Waal and F. de Wet, &quot;Quality measurements for mobile data collection in the developing world&quot;, in In Proc. 3rd International Workshop on Spoken Language Technologies for Under-resourced Languages (SLTU), Cape Town, South Africa, May 2012, pp. 139-145."
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/517"
+   ],
+   "dc.description": [
+    "The corpus contains orthographically transcribed broadband speech in each of South Africa&apos;s eleven official languages. Transcriptions are provided in XML format."
+   ],
+   "dc.format.extent": [
+    "Aux 1: 98:20:26 Aux 2: 32:54:24"
+   ],
+   "dc.format.medium": [
+    "N/A"
+   ],
+   "dc.format.size": [
+    "Aux 1: 7.62 GB, Aux 2: 2.65 GB"
+   ],
+   "dc.language.iso": [
+    "zul"
+   ],
+   "dc.publisher": [
+    "CSIR Meraka Institute",
+    "North-West University"
+   ],
+   "dc.subject": [
+    "isiZulu",
+    "Speech corpora",
+    "Transcribed"
+   ],
+   "dc.title": [
+    "NCHLT isiZulu Auxiliary Speech Corpus"
+   ],
+   "dc.media.type": [
+    "Speech"
+   ],
+   "dc.media.category": [
+    "Annotated Monolingual Speech Corpus"
+   ],
+   "dc.version": [
+    "1"
+   ],
+   "dc.project": [
+    "NCHLT Speech"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "isiZulu"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/531",
+  "title": "Representations of epistemological certainty and ontological ambiguity in selected earlier works by Joseph Conrad",
+  "description": "Representations of epistemological certainty and ontological ambiguity in selected earlier works by Joseph Conrad",
+  "url": "https://hdl.handle.net/20.500.12185/531",
+  "date_issued": "2019-02-18",
+  "languages": [
+   "en"
+  ],
+  "resource_type": "other",
+  "licence": "Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/"
+   ],
+   "dc.contributor.author": [
+    "Coetzer, G.C.",
+    "De Lange, A.M.",
+    "Botha, Y.V."
+   ],
+   "dc.date.accessioned": [
+    "2020-04-21T11:42:50Z"
+   ],
+   "dc.date.available": [
+    "2020-04-21T11:42:50Z"
+   ],
+   "dc.date.issued": [
+    "2019-02-18"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/531"
+   ],
+   "dc.description": [
+    "Representations of epistemological certainty and ontological ambiguity in selected earlier works by Joseph Conrad"
+   ],
+   "dc.language.iso": [
+    "eng"
+   ],
+   "dc.publisher": [
+    "North-West University"
+   ],
+   "dc.subject": [
+    "Epistemology",
+    "Joseph Conrad",
+    "Knowledge",
+    "Metaphor",
+    "Mimesis",
+    "Ontology",
+    "Stylometry"
+   ],
+   "dc.title": [
+    "Representations of epistemological certainty and ontological ambiguity in selected earlier works by Joseph Conrad"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "English"
+   ],
+   "local.collection.primary": [
+    "Resource Catalogue"
+   ],
+   "local.collection.secondary": [
+    "Resource Index"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/538",
+  "title": "Generic Bilingual Academic Wordlist with Definitions",
+  "description": "The academic wordlist has been developed to serve as a resource to students to assist them to better understand words used within the information they gather to complete their academic assignments and as a result enhance their academic career. \r\n\r\nThe bilingual wordlist contain 2427 terms with their part of speech indicated as well as definition and usage example provided in both Afrikaans and English.\r\n\r\nA multilingual version of this wordlist is available here: https://repo.sadilar.org/handle/20.500.12185/666",
+  "url": "https://hdl.handle.net/20.500.12185/538",
+  "date_issued": "2021",
+  "languages": [
+   "af",
+   "en"
+  ],
+  "resource_type": "dictionary",
+  "licence": "Creative Commons Attribution 4.0 International (CC-BY 4.0): https://www.creativecommons.org/licenses/by/4.0/",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 2,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 4.0 International (CC-BY 4.0): https://www.creativecommons.org/licenses/by/4.0/"
+   ],
+   "dc.contributor.author": [
+    "ICELDA",
+    "SADiLaR"
+   ],
+   "dc.date.accessioned": [
+    "2021-03-05T12:11:31Z"
+   ],
+   "dc.date.available": [
+    "2021-03-05T12:11:31Z"
+   ],
+   "dc.date.issued": [
+    "2021"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/538"
+   ],
+   "dc.description": [
+    "The academic wordlist has been developed to serve as a resource to students to assist them to better understand words used within the information they gather to complete their academic assignments and as a result enhance their academic career. \r\n\r\nThe bilingual wordlist contain 2427 terms with their part of speech indicated as well as definition and usage example provided in both Afrikaans and English.\r\n\r\nA multilingual version of this wordlist is available here: https://repo.sadilar.org/handle/20.500.12185/666"
+   ],
+   "dc.format": [
+    "Excel and PDF"
+   ],
+   "dc.format.extent": [
+    "2427"
+   ],
+   "dc.format.medium": [
+    "N/A"
+   ],
+   "dc.publisher": [
+    "ICELDA",
+    "SADiLaR"
+   ],
+   "dc.subject": [
+    "POS",
+    "Terminology List",
+    "Definition",
+    "Dictionary"
+   ],
+   "dc.title": [
+    "Generic Bilingual Academic Wordlist with Definitions"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Enriched Multilingual Terminology List"
+   ],
+   "dc.project": [
+    "SADiLaR Specialisation project: Multilingual wordlists in an academic context by the ICELDA node"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Afrikaans",
+    "English"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/541",
+  "title": "Code-switching among bilingual Afrikaans-Dutch children",
+  "description": "To describe the code-switching in the speech of pre-school, bilingual Afrikaans-Dutch children, novel language data of eight preschool children between the ages of 2;3, and 6;4 who are raised bilingually in Afrikaans and Dutch in South Africa were collected and analysed. The parent-report method was employed to collect the data, and the data collection period lasted a total of approximately two months.\r\n\r\nThe NWU HSSEC ethics number for the research is: NWU-02043-20-S7",
+  "url": "https://hdl.handle.net/20.500.12185/541",
+  "date_issued": "2021",
+  "languages": [
+   "af"
+  ],
+  "resource_type": "other",
+  "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode"
+   ],
+   "dc.contributor.author": [
+    "Rabe, Monique"
+   ],
+   "dc.contributor.other": [
+    "Rabe, Monique"
+   ],
+   "dc.date.accessioned": [
+    "2021-08-06T08:14:15Z"
+   ],
+   "dc.date.available": [
+    "2021-08-06T08:14:15Z"
+   ],
+   "dc.date.issued": [
+    "2021"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/541"
+   ],
+   "dc.description": [
+    "To describe the code-switching in the speech of pre-school, bilingual Afrikaans-Dutch children, novel language data of eight preschool children between the ages of 2;3, and 6;4 who are raised bilingually in Afrikaans and Dutch in South Africa were collected and analysed. The parent-report method was employed to collect the data, and the data collection period lasted a total of approximately two months.\r\n\r\nThe NWU HSSEC ethics number for the research is: NWU-02043-20-S7"
+   ],
+   "dc.format": [
+    "XLS"
+   ],
+   "dc.format.extent": [
+    "The speech data was collected over a period of two months."
+   ],
+   "dc.format.medium": [
+    "Text"
+   ],
+   "dc.format.size": [
+    "59 KB"
+   ],
+   "dc.publisher": [
+    "North-West University"
+   ],
+   "dc.subject": [
+    "Afrikaans",
+    "bilingual first language acquisition",
+    "Dutch",
+    "closely-related languages",
+    "construction grammar",
+    "non-cognates",
+    "non-identical cognates",
+    "false friends"
+   ],
+   "dc.title": [
+    "Code-switching among bilingual Afrikaans-Dutch children"
+   ],
+   "dc.media.category": [
+    "Enriched, annotated Afrikaans-Dutch dataset"
+   ],
+   "dc.version": [
+    "1.0"
+   ],
+   "dc.project": [
+    "An investigation of Afrikaans first language acquisition from cognitive approaches"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Afrikaans",
+    "Dutch"
+   ],
+   "local.verification": [
+    "Level 3"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/544",
+  "title": "COVID-19 Multilingual Terminology",
+  "description": "COVID-19 multilingual terminology list document in all the South African languages. The development of this terminology list was initiated by City of Tshwane and sponsored by the South African Centre for Digital Language Resources and the Department of Science and Innovation. PanSALB&apos;s national language boards assisted in the verification of the terminology list.",
+  "url": "https://hdl.handle.net/20.500.12185/544",
+  "date_issued": "2021-07",
+  "languages": [
+   "af",
+   "en",
+   "nr",
+   "xh",
+   "zu",
+   "nso",
+   "tn",
+   "st",
+   "ss",
+   "ve",
+   "ts"
+  ],
+  "resource_type": "dictionary",
+  "licence": "Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/"
+   ],
+   "dc.contributor.author": [
+    "City of Tshwane",
+    "South African Centre for Digital Language Resources (SADiLaR)",
+    "Department of Science and Innovation (DSI)",
+    "Pan South African Language Board (PanSALB)"
+   ],
+   "dc.date.accessioned": [
+    "2021-08-20T13:24:16Z"
+   ],
+   "dc.date.available": [
+    "2021-08-20T13:24:16Z"
+   ],
+   "dc.date.issued": [
+    "2021-07"
+   ],
+   "dc.identifier.isbn": [
+    "978-0-621-49193-7"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/544"
+   ],
+   "dc.description": [
+    "COVID-19 multilingual terminology list document in all the South African languages. The development of this terminology list was initiated by City of Tshwane and sponsored by the South African Centre for Digital Language Resources and the Department of Science and Innovation. PanSALB&apos;s national language boards assisted in the verification of the terminology list."
+   ],
+   "dc.format": [
+    "PDF"
+   ],
+   "dc.format.extent": [
+    "70 pages"
+   ],
+   "dc.format.medium": [
+    "N/A"
+   ],
+   "dc.format.size": [
+    "8.23 MB"
+   ],
+   "dc.publisher": [
+    "City of Tshwane",
+    "South African Centre for Digital Language Resources (SADiLaR)",
+    "Department of Science and Innovation",
+    "Pan South African Language Board (PanSALB)"
+   ],
+   "dc.subject": [
+    "COVID-19",
+    "Multilingual",
+    "Terminology"
+   ],
+   "dc.title": [
+    "COVID-19 Multilingual Terminology"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Multilingual terminology list"
+   ],
+   "dc.version": [
+    "1.0.0"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Afrikaans",
+    "English",
+    "isiNdebele",
+    "isiXhosa",
+    "isiZulu",
+    "Sepedi",
+    "Setswana",
+    "Sesotho",
+    "Siswati",
+    "Tshivenda",
+    "Xitsonga"
+   ],
+   "local.url": [
+    "www.tshwane.gov.za"
+   ],
+   "local.verification": [
+    "Level 3"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/547",
+  "title": "English-IsiNdebele Glossary of Medical Terms",
+  "description": "This is the PhD project, where English-isiNdebele glossary of medical terms was compiled by a PhD candidate.",
+  "url": "https://hdl.handle.net/20.500.12185/547",
+  "date_issued": "2021-09-01",
+  "languages": [
+   "en",
+   "nr"
+  ],
+  "resource_type": "dictionary",
+  "licence": "Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/"
+   ],
+   "dc.contributor.author": [
+    "Malele, Nomsebenzi"
+   ],
+   "dc.date.accessioned": [
+    "2021-10-08T10:39:26Z"
+   ],
+   "dc.date.available": [
+    "2021-10-08T10:39:26Z"
+   ],
+   "dc.date.issued": [
+    "2021-09-01"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/547"
+   ],
+   "dc.description": [
+    "This is the PhD project, where English-isiNdebele glossary of medical terms was compiled by a PhD candidate."
+   ],
+   "dc.format": [
+    "PDF"
+   ],
+   "dc.format.extent": [
+    "32 pages"
+   ],
+   "dc.format.medium": [
+    "N/A"
+   ],
+   "dc.format.size": [
+    "0.449 Mb"
+   ],
+   "dc.publisher": [
+    "University of South Africa (UNISA)"
+   ],
+   "dc.subject": [
+    "English-IsiNdebele",
+    "Glossary",
+    "Medical terms"
+   ],
+   "dc.title": [
+    "English-IsiNdebele Glossary of Medical Terms"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Bilingual text corpus"
+   ],
+   "dc.version": [
+    "1.0.0"
+   ],
+   "dc.project": [
+    "PhD Project"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "English",
+    "isiNdebele"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/548",
+  "title": "Core technologies for conjunctively written South African languages",
+  "description": "During this SADiLaR funded project, enriched corpora for the four official South African languages with a conjunctive orthography, \r\ni.e. isiNdebele (NR), isiXhosa (XH), isiZulu (ZU), and Siswati (SS) was developed. The corpora consist of approximately 50,000 tokens, \r\nparallel on sentence level, with English as source language, for each language. Each language’s corpus was annotated on three levels, namely morphological analysis, part of speech and lemmatisation (see: https://repo.sadilar.org/handle/20.500.12185/546). \r\n\r\nUsing the annotated data, 12 core technologies, i.e. morphological analysers, POS taggers and lemmatisers for each of the four languages were developed and packaged in a single graphical user interface (UI).",
+  "url": "https://hdl.handle.net/20.500.12185/548",
+  "date_issued": "2021-03-31",
+  "languages": [
+   "nr",
+   "xh",
+   "zu",
+   "ss"
+  ],
+  "resource_type": "tool",
+  "licence": "",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.contributor.author": [
+    "Du Toit, Jaco",
+    "Puttkammer, Martin"
+   ],
+   "dc.contributor.other": [
+    "Gent, Sunny",
+    "Gaustad, Tanja"
+   ],
+   "dc.date.accessioned": [
+    "2021-12-06T10:57:03Z"
+   ],
+   "dc.date.available": [
+    "2021-12-06T10:57:03Z"
+   ],
+   "dc.date.issued": [
+    "2021-03-31"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/548"
+   ],
+   "dc.description": [
+    "During this SADiLaR funded project, enriched corpora for the four official South African languages with a conjunctive orthography, \r\ni.e. isiNdebele (NR), isiXhosa (XH), isiZulu (ZU), and Siswati (SS) was developed. The corpora consist of approximately 50,000 tokens, \r\nparallel on sentence level, with English as source language, for each language. Each language’s corpus was annotated on three levels, namely morphological analysis, part of speech and lemmatisation (see: https://repo.sadilar.org/handle/20.500.12185/546). \r\n\r\nUsing the annotated data, 12 core technologies, i.e. morphological analysers, POS taggers and lemmatisers for each of the four languages were developed and packaged in a single graphical user interface (UI)."
+   ],
+   "dc.publisher": [
+    "North-West University, Centre for Language Technology (CTexT)"
+   ],
+   "dc.subject": [
+    "part of speech",
+    "part of speech tagging",
+    "part-of-speech tagging",
+    "part-of-speech",
+    "lemma",
+    "lemmatisation",
+    "lemmatization",
+    "morphology",
+    "morphological analysis",
+    "conjunctive languages",
+    "Nguni languages"
+   ],
+   "dc.title": [
+    "Core technologies for conjunctively written South African languages"
+   ],
+   "dc.type": [
+    "Modules"
+   ],
+   "dc.project": [
+    "Linguistic corpus enrichment for conjunctively written South African languages"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "isiNdebele",
+    "isiXhosa",
+    "isiZulu",
+    "Siswati"
+   ],
+   "local.verification": [
+    "Level 3"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/555",
+  "title": "Sesotho syllable wordlist",
+  "description": "This package contains a wordlist containing Sesotho words and their syllable information.",
+  "url": "https://hdl.handle.net/20.500.12185/555",
+  "date_issued": "2022-02-03",
+  "languages": [
+   "st"
+  ],
+  "resource_type": "dictionary",
+  "licence": "",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.contributor.author": [
+    "Sibeko, Johannes",
+    "van Zaanen, Menno"
+   ],
+   "dc.date.accessioned": [
+    "2022-02-10T09:52:22Z"
+   ],
+   "dc.date.available": [
+    "2022-02-10T09:52:22Z"
+   ],
+   "dc.date.issued": [
+    "2022-02-03"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/555"
+   ],
+   "dc.description": [
+    "This package contains a wordlist containing Sesotho words and their syllable information."
+   ],
+   "dc.format": [
+    "text"
+   ],
+   "dc.publisher": [
+    "South African Centre for Digital Language Resources"
+   ],
+   "dc.subject": [
+    "syllabification",
+    "syllable"
+   ],
+   "dc.title": [
+    "Sesotho syllable wordlist"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Wordlist"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Sesotho"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/557",
+  "title": "South African Multilingual Learner Corpus of Academic Texts (SAMuLCAT)",
+  "description": "NOTE: THIS HAS BEEN SUPERSEDED. See\r\nhttps://hdl.handle.net/20.500.12185/585 \r\n\r\nThe South African Multilingual Learner Corpus of Academic Texts (SAMuLCAT) is a multi-genre, multi-level learner corpus developed by the Inter-institutional Centre for Language Development and Assessment (ICELDA) in collaboration with the South African Centre for Digital Language Resources (SADiLaR). This corpus includes shorter and longer pieces of texts, from an array of genres, different fields of study, and at all levels of study. The corpus was, and continues to be, contributed to by several institutions of higher education that are part of the ICELDA network. Ethical clearance has been granted at all partnering institutions to collect data; this includes informed consent by all students who contributed to SAMULCAT. The corpus is augmented by two sets of metadata. The first set includes mainly biographical detail about students (completed by students themselves); the second set includes more information on different task types and texts included in the corpus (completed by e.g. lecturers, writing centre staff, etc.). Data can be filtered through the metadata filters available in the search functionality of the corpus. The corpus is available under the creative commons 4.0 license and is open source. Use of the corpus for research purposes requires permission from SADiLaR, and applications should include evidence of ethical clearance from the research institutions to which staff and students are affiliated to.\r\n\r\nMore information about the design of the corpus and metadata available in the corpus can be found in the following article:\r\nCarstens, A. and Eiselen, R., 2019. Designing a South African multilingual learner corpus of academic texts (SAMuLCAT). Language Matters, 50(1), pp.64-83. \r\n\r\nAnnotation\r\nCorpora for the indigenous South African languages are automatically annotated for lemmas and part of speech using the available NCHLT Text lemmatisers and part of speech taggers. Information on the accuracy and tag sets for these languages are available here: NCHLT Web Service. No quality control of the automatic annotations was performed.\r\n\r\nThe English data is annotated using the open-source NLP4J library available here: https://emorynlp.github.io/nlp4j/",
+  "url": "https://hdl.handle.net/20.500.12185/557",
+  "date_issued": "2021",
+  "languages": [
+   "af",
+   "en"
+  ],
+  "resource_type": "corpus",
+  "licence": "Creative Commons Attribution 4.0 International Public License",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 0,
+  "access_status": "metadata.only",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 4.0 International Public License"
+   ],
+   "dc.contributor.author": [
+    "Van Dyk, Tobie"
+   ],
+   "dc.date.accessioned": [
+    "2022-04-06T16:21:57Z"
+   ],
+   "dc.date.available": [
+    "2022-04-06T16:21:57Z"
+   ],
+   "dc.date.issued": [
+    "2021"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/557"
+   ],
+   "dc.description": [
+    "NOTE: THIS HAS BEEN SUPERSEDED. See\r\nhttps://hdl.handle.net/20.500.12185/585 \r\n\r\nThe South African Multilingual Learner Corpus of Academic Texts (SAMuLCAT) is a multi-genre, multi-level learner corpus developed by the Inter-institutional Centre for Language Development and Assessment (ICELDA) in collaboration with the South African Centre for Digital Language Resources (SADiLaR). This corpus includes shorter and longer pieces of texts, from an array of genres, different fields of study, and at all levels of study. The corpus was, and continues to be, contributed to by several institutions of higher education that are part of the ICELDA network. Ethical clearance has been granted at all partnering institutions to collect data; this includes informed consent by all students who contributed to SAMULCAT. The corpus is augmented by two sets of metadata. The first set includes mainly biographical detail about students (completed by students themselves); the second set includes more information on different task types and texts included in the corpus (completed by e.g. lecturers, writing centre staff, etc.). Data can be filtered through the metadata filters available in the search functionality of the corpus. The corpus is available under the creative commons 4.0 license and is open source. Use of the corpus for research purposes requires permission from SADiLaR, and applications should include evidence of ethical clearance from the research institutions to which staff and students are affiliated to.\r\n\r\nMore information about the design of the corpus and metadata available in the corpus can be found in the following article:\r\nCarstens, A. and Eiselen, R., 2019. Designing a South African multilingual learner corpus of academic texts (SAMuLCAT). Language Matters, 50(1), pp.64-83. \r\n\r\nAnnotation\r\nCorpora for the indigenous South African languages are automatically annotated for lemmas and part of speech using the available NCHLT Text lemmatisers and part of speech taggers. Information on the accuracy and tag sets for these languages are available here: NCHLT Web Service. No quality control of the automatic annotations was performed.\r\n\r\nThe English data is annotated using the open-source NLP4J library available here: https://emorynlp.github.io/nlp4j/"
+   ],
+   "dc.format": [
+    "XML, text"
+   ],
+   "dc.publisher": [
+    "ICELDA",
+    "SADiLaR"
+   ],
+   "dc.relation.isreplacedby": [
+    "https://hdl.handle.net/20.500.12185/585"
+   ],
+   "dc.subject": [
+    "Learner Corpus",
+    "L2",
+    "multi-genre"
+   ],
+   "dc.title": [
+    "South African Multilingual Learner Corpus of Academic Texts (SAMuLCAT)"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.version": [
+    "1.0"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Afrikaans",
+    "English"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/561",
+  "title": "Proof of concept: Afrikaans English Venda E-dictionary",
+  "description": "This proof of concept is a result of an experiment to compile a trilingual e-dictionary for Afrikaans, Venda and English. It includes 613 items and is compatible with the Lexonomy online dictionary interface. A paper describing this first version of the dictionary and decisions made during compilation has been accepted for publication (details to follow on publication).",
+  "url": "https://hdl.handle.net/20.500.12185/561",
+  "date_issued": "2022-03-04",
+  "languages": [
+   "af",
+   "en",
+   "ve"
+  ],
+  "resource_type": "dictionary",
+  "licence": "Creative Commons Attribution 4.0 International (CC-BY 4.0): https://www.creativecommons.org/licenses/by/4.0/",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 4.0 International (CC-BY 4.0): https://www.creativecommons.org/licenses/by/4.0/"
+   ],
+   "dc.contributor.author": [
+    "Bosch, Sonja",
+    "Griesel, Marissa",
+    "Taljaard, Elsabé"
+   ],
+   "dc.date.accessioned": [
+    "2022-06-22T21:52:05Z"
+   ],
+   "dc.date.available": [
+    "2022-06-22T21:52:05Z"
+   ],
+   "dc.date.issued": [
+    "2022-03-04"
+   ],
+   "dc.identifier.citation": [
+    "To be updated when publication appears."
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/561"
+   ],
+   "dc.description": [
+    "This proof of concept is a result of an experiment to compile a trilingual e-dictionary for Afrikaans, Venda and English. It includes 613 items and is compatible with the Lexonomy online dictionary interface. A paper describing this first version of the dictionary and decisions made during compilation has been accepted for publication (details to follow on publication)."
+   ],
+   "dc.format": [
+    "XML"
+   ],
+   "dc.format.extent": [
+    "613 dictionary items"
+   ],
+   "dc.format.size": [
+    "249kb"
+   ],
+   "dc.publisher": [
+    "Published as a Lexonomy dictionary (https://www.lexonomy.eu/POCVenEngAfr/)"
+   ],
+   "dc.subject": [
+    "VENDA-ENGLISH-AFRIKAANS",
+    "TRILINGUAL DICTIONARY",
+    "ELECTRONIC / ONLINE RESOURCES",
+    "LEXONOMY"
+   ],
+   "dc.title": [
+    "Proof of concept: Afrikaans English Venda E-dictionary"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.version": [
+    "Proof of concept version 1."
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Afrikaans",
+    "English",
+    "Tshivenda"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/567",
+  "title": "N|uu language archive",
+  "description": "This data collection contains recordings and transcriptions of the\r\nN|uu language.  This includes N|uu recordings, South African Nama and\r\na local variety of Afrikaans known by the speakers as &quot;Onse\r\nAfrikaans&quot; or &quot;Our Afrikaans&quot;.  All data collected between 2001 and\r\n2022 were collected from mother tongue speakers of the target\r\nlanguages on site in Upington, Askham and Witdraai in the Northern\r\nCape.",
+  "url": "https://hdl.handle.net/20.500.12185/567",
+  "date_issued": "2022-11-15",
+  "languages": [
+   "af",
+   "en"
+  ],
+  "resource_type": "speech",
+  "licence": "Attribution-NonCommercial 3.0 South Africa (CC BY-NC 3.0 ZA)",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 2,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Attribution-NonCommercial 3.0 South Africa (CC BY-NC 3.0 ZA)"
+   ],
+   "dc.contributor.author": [
+    "Collins, Christopher T",
+    "Exter, Mats",
+    "Jones, Kerry",
+    "Namaseb, Levi",
+    "Sands, Bonny",
+    "Witzlack-Makarevich, Alena"
+   ],
+   "dc.date.accessioned": [
+    "2022-11-16T06:38:05Z"
+   ],
+   "dc.date.available": [
+    "2022-11-16T06:38:05Z"
+   ],
+   "dc.date.issued": [
+    "2022-11-15"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/567"
+   ],
+   "dc.description": [
+    "This data collection contains recordings and transcriptions of the\r\nN|uu language.  This includes N|uu recordings, South African Nama and\r\na local variety of Afrikaans known by the speakers as &quot;Onse\r\nAfrikaans&quot; or &quot;Our Afrikaans&quot;.  All data collected between 2001 and\r\n2022 were collected from mother tongue speakers of the target\r\nlanguages on site in Upington, Askham and Witdraai in the Northern\r\nCape."
+   ],
+   "dc.format": [
+    "wav"
+   ],
+   "dc.publisher": [
+    "South African Centre for Digital Language Resources"
+   ],
+   "dc.subject": [
+    "N|uu",
+    "Speech",
+    "Transcription",
+    "Lexicon"
+   ],
+   "dc.title": [
+    "N|uu language archive"
+   ],
+   "dc.media.type": [
+    "Multimodal"
+   ],
+   "dc.media.category": [
+    "Speech recordings with transcriptions"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Afrikaans",
+    "English",
+    "Other"
+   ],
+   "dc.languages.other": [
+    "N|uu, Nama"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/569",
+  "title": "Autshumato English-Tshivenḓa Parallel Corpora",
+  "description": "Aligned parallel corpora for the following language pair: English-Tshivenḓa. Data was crawled from various multilingual government websites, sourced from translated material and created by translating English sentences into Tshivenḓa. The data is given as two separate UTF-8 text files, with each aligned segment on a newline.",
+  "url": "https://hdl.handle.net/20.500.12185/569",
+  "date_issued": "2020-09-30",
+  "languages": [
+   "en",
+   "ve"
+  ],
+  "resource_type": "corpus",
+  "licence": "Creative Commons Attribution 4.0 International",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 4.0 International"
+   ],
+   "dc.contributor.author": [
+    "McKellar, Cindy"
+   ],
+   "dc.contributor.other": [
+    "Puttkammer, Martin",
+    "Gaustad, Tanja",
+    "van Heerden, Jacques",
+    "Gent, Sunny"
+   ],
+   "dc.date.accessioned": [
+    "2022-12-15T06:33:16Z"
+   ],
+   "dc.date.available": [
+    "2022-12-15T06:33:16Z"
+   ],
+   "dc.date.issued": [
+    "2020-09-30"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/569"
+   ],
+   "dc.description": [
+    "Aligned parallel corpora for the following language pair: English-Tshivenḓa. Data was crawled from various multilingual government websites, sourced from translated material and created by translating English sentences into Tshivenḓa. The data is given as two separate UTF-8 text files, with each aligned segment on a newline."
+   ],
+   "dc.format": [
+    "Txt"
+   ],
+   "dc.format.extent": [
+    "Segments: 124,791 English Words: 2,003,583 Tshivenḓa Words:2,523,402"
+   ],
+   "dc.format.size": [
+    "10 Mb"
+   ],
+   "dc.publisher": [
+    "North-West University; Centre for Text Technology (CTexT)"
+   ],
+   "dc.subject": [
+    "Autshumato",
+    "Tshivenḓa",
+    "Parallel Corpora"
+   ],
+   "dc.title": [
+    "Autshumato English-Tshivenḓa Parallel Corpora"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Multilingual text corpora: Aligned"
+   ],
+   "dc.version": [
+    "Version: 1.0 (Final)"
+   ],
+   "dc.project": [
+    "Autshumato"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "English",
+    "Tshivenda"
+   ],
+   "local.url": [
+    "http://humanities.nwu.ac.za/ctext"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/579",
+  "title": "Autshumato English-Xitsonga Parallel Corpora",
+  "description": "Aligned parallel corpora for the language pair English-Xitsonga. The data is given as two separate UTF-8 text files, with each aligned segment on a newline. The data was specifically selected and formatted for use in the training of machine translation systems. Further clean-up and processing might be required depending on the task the data is reused for.",
+  "url": "https://hdl.handle.net/20.500.12185/579",
+  "date_issued": "2022-09-30",
+  "languages": [
+   "en",
+   "ts"
+  ],
+  "resource_type": "corpus",
+  "licence": "Creative Commons Attribution 4.0 International",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 4.0 International"
+   ],
+   "dc.contributor.author": [
+    "McKellar, Cindy"
+   ],
+   "dc.contributor.other": [
+    "Gaustad Van Zaanen, Tanja",
+    "Puttkammer, Martin",
+    "Gent, Sunny"
+   ],
+   "dc.date.accessioned": [
+    "2022-12-15T06:35:13Z"
+   ],
+   "dc.date.available": [
+    "2022-12-15T06:35:13Z"
+   ],
+   "dc.date.issued": [
+    "2022-09-30"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/579"
+   ],
+   "dc.description": [
+    "Aligned parallel corpora for the language pair English-Xitsonga. The data is given as two separate UTF-8 text files, with each aligned segment on a newline. The data was specifically selected and formatted for use in the training of machine translation systems. Further clean-up and processing might be required depending on the task the data is reused for."
+   ],
+   "dc.format": [
+    "Txt"
+   ],
+   "dc.format.extent": [
+    "Aligned Segments: 170 589 English Words: 2 022 548 Xitsonga Words: 2 427 634"
+   ],
+   "dc.format.medium": [
+    "Text; UTF8"
+   ],
+   "dc.format.size": [
+    "9.62 Mb (zipped)"
+   ],
+   "dc.publisher": [
+    "CTexT® (Centre for Text Technology, North-West University)"
+   ],
+   "dc.subject": [
+    "Autshumato",
+    "English",
+    "Xitsonga"
+   ],
+   "dc.title": [
+    "Autshumato English-Xitsonga Parallel Corpora"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Multilingual text corpora: Aligned"
+   ],
+   "dc.version": [
+    "2.0 (Final)"
+   ],
+   "dc.project": [
+    "Autshumato VI"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "English",
+    "Xitsonga"
+   ],
+   "local.url": [
+    "http://autshumato.sourceforge.net/"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/634",
+  "title": "NCHLT isiXhosa GloVe embeddings",
+  "description": "Static word embedding model based on the Global Vectors architecture (Pennington et al., 2014). The embeddings provide real-valued vector representations for isiXhosa text.",
+  "url": "https://hdl.handle.net/20.500.12185/634",
+  "date_issued": "2023-05-01",
+  "languages": [
+   "xh"
+  ],
+  "resource_type": "model",
+  "licence": "Creative Commons Attribution 4.0 International (CC-BY  4.0)",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 4.0 International (CC-BY  4.0)"
+   ],
+   "dc.contributor.author": [
+    "Roald Eiselen"
+   ],
+   "dc.contributor.other": [
+    "Rico Koen",
+    "Albertus Kruger",
+    "Jacques van Heerden"
+   ],
+   "dc.date.accessioned": [
+    "2023-07-28T08:11:20Z",
+    "2023-05-01"
+   ],
+   "dc.date.available": [
+    "2023-07-28T08:11:20Z",
+    "2023-05-01"
+   ],
+   "dc.date.issued": [
+    "2023-05-01"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/634"
+   ],
+   "dc.description": [
+    "Static word embedding model based on the Global Vectors architecture (Pennington et al., 2014). The embeddings provide real-valued vector representations for isiXhosa text."
+   ],
+   "dc.format.extent": [
+    "Training data: Paragraphs: 718,751; Token count: 13,190,962;\nVocab size: 461,798; Embedding dimensions: 300;"
+   ],
+   "dc.format.size": [
+    "486.67MB (Zipped)"
+   ],
+   "dc.language.iso": [
+    "xh"
+   ],
+   "dc.publisher": [
+    "North-West University; Centre for Text Technology (CTexT)"
+   ],
+   "dc.source": [
+    "Web",
+    "Government Documents"
+   ],
+   "dc.title": [
+    "NCHLT isiXhosa GloVe embeddings"
+   ],
+   "dc.type": [
+    "Modules"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Word embeddings"
+   ],
+   "dc.project": [
+    "NCHLT Text IV"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "isiXhosa"
+   ],
+   "dc.software.requirements": [
+    "Python"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/637",
+  "title": "NCHLT isiNdebele RoBERTa language model",
+  "description": "Contextual masked language model based on the RoBERTa architecture (Liu et al., 2019). The model is trained as a masked language model and not fine-tuned for any downstream process. The model can be used both as a masked LM or as an embedding model to provide real-valued vectorised respresentations of words or string sequences for isiNdebele text.",
+  "url": "https://hdl.handle.net/20.500.12185/637",
+  "date_issued": "2023-05-01",
+  "languages": [
+   "nr"
+  ],
+  "resource_type": "model",
+  "licence": "Creative Commons Attribution 4.0 International (CC-BY  4.0)",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 4.0 International (CC-BY  4.0)"
+   ],
+   "dc.contributor.author": [
+    "Roald Eiselen"
+   ],
+   "dc.contributor.other": [
+    "Rico Koen",
+    "Albertus Kruger",
+    "Jacques van Heerden"
+   ],
+   "dc.date.accessioned": [
+    "2023-07-28T08:11:33Z",
+    "2023-05-01"
+   ],
+   "dc.date.available": [
+    "2023-07-28T08:11:33Z",
+    "2023-05-01"
+   ],
+   "dc.date.issued": [
+    "2023-05-01"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/637"
+   ],
+   "dc.description": [
+    "Contextual masked language model based on the RoBERTa architecture (Liu et al., 2019). The model is trained as a masked language model and not fine-tuned for any downstream process. The model can be used both as a masked LM or as an embedding model to provide real-valued vectorised respresentations of words or string sequences for isiNdebele text."
+   ],
+   "dc.format.extent": [
+    "Training data: Paragraphs: 247,926; Token count: 3,633,845;\nVocab size: 30,000; Embedding dimensions: 768;"
+   ],
+   "dc.format.size": [
+    "236.06MB (Zipped)"
+   ],
+   "dc.language.iso": [
+    "nr"
+   ],
+   "dc.publisher": [
+    "North-West University; Centre for Text Technology (CTexT)"
+   ],
+   "dc.source": [
+    "Web",
+    "Government Documents"
+   ],
+   "dc.title": [
+    "NCHLT isiNdebele RoBERTa language model"
+   ],
+   "dc.type": [
+    "Modules"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Language model"
+   ],
+   "dc.project": [
+    "NCHLT Text IV"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "isiNdebele"
+   ],
+   "dc.software.requirements": [
+    "Python"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/639",
+  "title": "NCHLT Siswati RoBERTa language model",
+  "description": "Contextual masked language model based on the RoBERTa architecture (Liu et al., 2019). The model is trained as a masked language model and not fine-tuned for any downstream process. The model can be used both as a masked LM or as an embedding model to provide real-valued vectorised respresentations of words or string sequences for Siswati text.",
+  "url": "https://hdl.handle.net/20.500.12185/639",
+  "date_issued": "2023-05-01",
+  "languages": [
+   "ss"
+  ],
+  "resource_type": "model",
+  "licence": "Creative Commons Attribution 4.0 International (CC-BY  4.0)",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 4.0 International (CC-BY  4.0)"
+   ],
+   "dc.contributor.author": [
+    "Roald Eiselen"
+   ],
+   "dc.contributor.other": [
+    "Rico Koen",
+    "Albertus Kruger",
+    "Jacques van Heerden"
+   ],
+   "dc.date.accessioned": [
+    "2023-07-28T08:11:39Z",
+    "2023-05-01"
+   ],
+   "dc.date.available": [
+    "2023-07-28T08:11:39Z",
+    "2023-05-01"
+   ],
+   "dc.date.issued": [
+    "2023-05-01"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/639"
+   ],
+   "dc.description": [
+    "Contextual masked language model based on the RoBERTa architecture (Liu et al., 2019). The model is trained as a masked language model and not fine-tuned for any downstream process. The model can be used both as a masked LM or as an embedding model to provide real-valued vectorised respresentations of words or string sequences for Siswati text."
+   ],
+   "dc.format.extent": [
+    "Training data: Paragraphs: 299,112; Token count: 4,436,576;\nVocab size: 30,000; Embedding dimensions: 768;"
+   ],
+   "dc.format.size": [
+    "236.02MB (Zipped)"
+   ],
+   "dc.language.iso": [
+    "ss"
+   ],
+   "dc.publisher": [
+    "North-West University; Centre for Text Technology (CTexT)"
+   ],
+   "dc.source": [
+    "Web",
+    "Government Documents"
+   ],
+   "dc.title": [
+    "NCHLT Siswati RoBERTa language model"
+   ],
+   "dc.type": [
+    "Modules"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Language model"
+   ],
+   "dc.project": [
+    "NCHLT Text IV"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Siswati"
+   ],
+   "dc.software.requirements": [
+    "Python"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/641",
+  "title": "NCHLT Setswana RoBERTa language model",
+  "description": "Contextual masked language model based on the RoBERTa architecture (Liu et al., 2019). The model is trained as a masked language model and not fine-tuned for any downstream process. The model can be used both as a masked LM or as an embedding model to provide real-valued vectorised respresentations of words or string sequences for Setswana text.",
+  "url": "https://hdl.handle.net/20.500.12185/641",
+  "date_issued": "2023-05-01",
+  "languages": [
+   "tn"
+  ],
+  "resource_type": "model",
+  "licence": "Creative Commons Attribution 4.0 International (CC-BY  4.0)",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 4.0 International (CC-BY  4.0)"
+   ],
+   "dc.contributor.author": [
+    "Roald Eiselen"
+   ],
+   "dc.contributor.other": [
+    "Rico Koen",
+    "Albertus Kruger",
+    "Jacques van Heerden"
+   ],
+   "dc.date.accessioned": [
+    "2023-07-28T08:11:46Z",
+    "2023-05-01"
+   ],
+   "dc.date.available": [
+    "2023-07-28T08:11:46Z",
+    "2023-05-01"
+   ],
+   "dc.date.issued": [
+    "2023-05-01"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/641"
+   ],
+   "dc.description": [
+    "Contextual masked language model based on the RoBERTa architecture (Liu et al., 2019). The model is trained as a masked language model and not fine-tuned for any downstream process. The model can be used both as a masked LM or as an embedding model to provide real-valued vectorised respresentations of words or string sequences for Setswana text."
+   ],
+   "dc.format.extent": [
+    "Training data: Paragraphs: 515,961; Token count: 14,518,437;\nVocab size: 30,000; Embedding dimensions: 768;"
+   ],
+   "dc.format.size": [
+    "235.79MB (Zipped)"
+   ],
+   "dc.language.iso": [
+    "tn"
+   ],
+   "dc.publisher": [
+    "North-West University; Centre for Text Technology (CTexT)"
+   ],
+   "dc.source": [
+    "Web",
+    "Government Documents"
+   ],
+   "dc.title": [
+    "NCHLT Setswana RoBERTa language model"
+   ],
+   "dc.type": [
+    "Modules"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Language model"
+   ],
+   "dc.project": [
+    "NCHLT Text IV"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Setswana"
+   ],
+   "dc.software.requirements": [
+    "Python"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/645",
+  "title": "NCHLT isiZulu RoBERTa language model",
+  "description": "Contextual masked language model based on the RoBERTa architecture (Liu et al., 2019). The model is trained as a masked language model and not fine-tuned for any downstream process. The model can be used both as a masked LM or as an embedding model to provide real-valued vectorised respresentations of words or string sequences for isiZulu text.",
+  "url": "https://hdl.handle.net/20.500.12185/645",
+  "date_issued": "2023-05-01",
+  "languages": [
+   "zu"
+  ],
+  "resource_type": "model",
+  "licence": "Creative Commons Attribution 4.0 International (CC-BY  4.0)",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 4.0 International (CC-BY  4.0)"
+   ],
+   "dc.contributor.author": [
+    "Roald Eiselen"
+   ],
+   "dc.contributor.other": [
+    "Rico Koen",
+    "Albertus Kruger",
+    "Jacques van Heerden"
+   ],
+   "dc.date.accessioned": [
+    "2023-07-28T08:11:58Z",
+    "2023-05-01"
+   ],
+   "dc.date.available": [
+    "2023-07-28T08:11:58Z",
+    "2023-05-01"
+   ],
+   "dc.date.issued": [
+    "2023-05-01"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/645"
+   ],
+   "dc.description": [
+    "Contextual masked language model based on the RoBERTa architecture (Liu et al., 2019). The model is trained as a masked language model and not fine-tuned for any downstream process. The model can be used both as a masked LM or as an embedding model to provide real-valued vectorised respresentations of words or string sequences for isiZulu text."
+   ],
+   "dc.format.extent": [
+    "Training data: Paragraphs: 816,776; Token count: 15,801,081;\nVocab size: 30,000; Embedding dimensions: 768;"
+   ],
+   "dc.format.size": [
+    "235.73MB (Zipped)"
+   ],
+   "dc.language.iso": [
+    "zu"
+   ],
+   "dc.publisher": [
+    "North-West University; Centre for Text Technology (CTexT)"
+   ],
+   "dc.source": [
+    "Web",
+    "Government Documents"
+   ],
+   "dc.title": [
+    "NCHLT isiZulu RoBERTa language model"
+   ],
+   "dc.type": [
+    "Modules"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Language model"
+   ],
+   "dc.project": [
+    "NCHLT Text IV"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "isiZulu"
+   ],
+   "dc.software.requirements": [
+    "Python"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/646",
+  "title": "NCHLT Afrikaans word2vec-CBOW embeddings",
+  "description": "Static word embeddings for the continuous bag of words (CBoW) flavour of the word2vec (w2v) architecture (Mikolov et al., 2013). The embedding provides real-valued vector representations for Afrikaans text.",
+  "url": "https://hdl.handle.net/20.500.12185/646",
+  "date_issued": "2023-05-01",
+  "languages": [
+   "af"
+  ],
+  "resource_type": "model",
+  "licence": "Creative Commons Attribution 4.0 International (CC-BY  4.0)",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 4.0 International (CC-BY  4.0)"
+   ],
+   "dc.contributor.author": [
+    "Roald Eiselen"
+   ],
+   "dc.contributor.other": [
+    "Rico Koen",
+    "Albertus Kruger",
+    "Jacques van Heerden"
+   ],
+   "dc.date.accessioned": [
+    "2023-07-28T08:12:03Z",
+    "2023-05-01"
+   ],
+   "dc.date.available": [
+    "2023-07-28T08:12:03Z",
+    "2023-05-01"
+   ],
+   "dc.date.issued": [
+    "2023-05-01"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/646"
+   ],
+   "dc.description": [
+    "Static word embeddings for the continuous bag of words (CBoW) flavour of the word2vec (w2v) architecture (Mikolov et al., 2013). The embedding provides real-valued vector representations for Afrikaans text."
+   ],
+   "dc.format.extent": [
+    "Training data: Paragraphs: 12,794,432; Token count: 381,087,586;\nVocab size: 182,630; Embedding dimensions: 600;"
+   ],
+   "dc.format.size": [
+    "396.16MB (Zipped)"
+   ],
+   "dc.language.iso": [
+    "af"
+   ],
+   "dc.publisher": [
+    "North-West University; Centre for Text Technology (CTexT)"
+   ],
+   "dc.source": [
+    "Web",
+    "Government Documents"
+   ],
+   "dc.title": [
+    "NCHLT Afrikaans word2vec-CBOW embeddings"
+   ],
+   "dc.type": [
+    "Modules"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Word embeddings"
+   ],
+   "dc.project": [
+    "NCHLT Text IV"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Afrikaans"
+   ],
+   "dc.software.requirements": [
+    "Python"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/661",
+  "title": "NCHLT Setswana word2vec-Skipgram embeddings",
+  "description": "Static word embeddings for the Skipgram flavour of the word2vec (w2v) architecture (Mikolov et al., 2013). The embedding provides real-valued vector representations for Setswana text.",
+  "url": "https://hdl.handle.net/20.500.12185/661",
+  "date_issued": "2023-05-01",
+  "languages": [
+   "tn"
+  ],
+  "resource_type": "model",
+  "licence": "Creative Commons Attribution 4.0 International (CC-BY  4.0)",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 1,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 4.0 International (CC-BY  4.0)"
+   ],
+   "dc.contributor.author": [
+    "Roald Eiselen"
+   ],
+   "dc.contributor.other": [
+    "Rico Koen",
+    "Albertus Kruger",
+    "Jacques van Heerden"
+   ],
+   "dc.date.accessioned": [
+    "2023-07-28T08:12:26Z",
+    "2023-05-01"
+   ],
+   "dc.date.available": [
+    "2023-07-28T08:12:26Z",
+    "2023-05-01"
+   ],
+   "dc.date.issued": [
+    "2023-05-01"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/661"
+   ],
+   "dc.description": [
+    "Static word embeddings for the Skipgram flavour of the word2vec (w2v) architecture (Mikolov et al., 2013). The embedding provides real-valued vector representations for Setswana text."
+   ],
+   "dc.format.extent": [
+    "Training data: Paragraphs: 515,961; Token count: 14,518,437;\nVocab size: 18,379; Embedding dimensions: 400;"
+   ],
+   "dc.format.size": [
+    "26.28MB (Zipped)"
+   ],
+   "dc.language.iso": [
+    "tn"
+   ],
+   "dc.publisher": [
+    "North-West University; Centre for Text Technology (CTexT)"
+   ],
+   "dc.source": [
+    "Web",
+    "Government Documents"
+   ],
+   "dc.title": [
+    "NCHLT Setswana word2vec-Skipgram embeddings"
+   ],
+   "dc.type": [
+    "Modules"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "Word embeddings"
+   ],
+   "dc.project": [
+    "NCHLT Text IV"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Setswana"
+   ],
+   "dc.software.requirements": [
+    "Python"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/670",
+  "title": "POS annotated corpus in 5 different genres for Sepedi",
+  "description": "This corpus contains POS annotated data in 5 different genres for Sepedi.\r\n\r\nThe text types included are:\r\n\r\n- CAPS gr12 (Academic) - https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations.aspx;\r\n- PhD Theses (Academic) - for Sepedi https://repository.up.ac.za/;\r\n- Magazines (Non-Academic) - CTexT acquired data from Pula Imvula;\r\n- News (Non-Academic) - for Sepedi CTexT acquired data;\r\n- Novels (Fiction) - SADiLaR acquired data from OUP and Shuter and Shooter.\r\n\r\nFor Sepedi, the data was tagged using the NCHLT webservices. The POS tags were then converted to the latest POS tag set (see protocol).\r\n\r\nThe data is given as txt files where each line contains a token and the corresponding POS tag, tab separated.\r\n\r\nEach text type data file contains approximately 5,000 tokens, amounting to a total of 25,000 tokens per languages. Please see the protocols for more details on the POS tags used.\r\n\r\nContents: Sepedi CAPS gr12 - 6,634 tokens, Sepedi PhD Theses - 7,395 tokens, Sepedi Magazines - 5,547 tokens, Sepedi News - 8,782 tokens, Sepedi Novels - 6,924 tokens. Total Sepedi: 30,158 tokens.",
+  "url": "https://hdl.handle.net/20.500.12185/670",
+  "date_issued": "2024-01-31",
+  "languages": [
+   "nso"
+  ],
+  "resource_type": "corpus",
+  "licence": "CC BY 4.0",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 2,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "CC BY 4.0"
+   ],
+   "dc.contributor.author": [
+    "Gaustad, Tanja"
+   ],
+   "dc.date.accessioned": [
+    "2024-03-27T08:14:26Z"
+   ],
+   "dc.date.available": [
+    "2024-03-27T08:14:26Z"
+   ],
+   "dc.date.issued": [
+    "2024-01-31"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/670"
+   ],
+   "dc.description": [
+    "This corpus contains POS annotated data in 5 different genres for Sepedi.\r\n\r\nThe text types included are:\r\n\r\n- CAPS gr12 (Academic) - https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations.aspx;\r\n- PhD Theses (Academic) - for Sepedi https://repository.up.ac.za/;\r\n- Magazines (Non-Academic) - CTexT acquired data from Pula Imvula;\r\n- News (Non-Academic) - for Sepedi CTexT acquired data;\r\n- Novels (Fiction) - SADiLaR acquired data from OUP and Shuter and Shooter.\r\n\r\nFor Sepedi, the data was tagged using the NCHLT webservices. The POS tags were then converted to the latest POS tag set (see protocol).\r\n\r\nThe data is given as txt files where each line contains a token and the corresponding POS tag, tab separated.\r\n\r\nEach text type data file contains approximately 5,000 tokens, amounting to a total of 25,000 tokens per languages. Please see the protocols for more details on the POS tags used.\r\n\r\nContents: Sepedi CAPS gr12 - 6,634 tokens, Sepedi PhD Theses - 7,395 tokens, Sepedi Magazines - 5,547 tokens, Sepedi News - 8,782 tokens, Sepedi Novels - 6,924 tokens. Total Sepedi: 30,158 tokens."
+   ],
+   "dc.format": [
+    "text"
+   ],
+   "dc.format.extent": [
+    "30,158 tokens"
+   ],
+   "dc.format.medium": [
+    "N/A"
+   ],
+   "dc.format.size": [
+    "200 kb"
+   ],
+   "dc.publisher": [
+    "Centre for Text Technology (CTexT)"
+   ],
+   "dc.subject": [
+    "annotated",
+    "part of speech",
+    "domains"
+   ],
+   "dc.title": [
+    "POS annotated corpus in 5 different genres for Sepedi"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "annotated text corpus"
+   ],
+   "dc.version": [
+    "1.0"
+   ],
+   "dc.project": [
+    "Linguistic corpus enrichment for South African languages"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Sepedi"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/674",
+  "title": "Morphologically annotated corpus for Setswana",
+  "description": "NCHLT corpus of morphologically annotated tokens in Setswana converted to the tags used during phases 1 and 2 of the SADiLaR-II project. \r\nThe data is given as txt files. Each line consists of a token and the corresponding morphological analysis, tab separated.\r\nThe file for Setswana contains a total of 72,609 tokens. All the data has been automatically converted, then manually checked and re-annotated where necessary by linguistic experts as well as quality controlled. Please see the included protocol for more details on the morphological tags used.",
+  "url": "https://hdl.handle.net/20.500.12185/674",
+  "date_issued": "2024-01-31",
+  "languages": [
+   "tn"
+  ],
+  "resource_type": "corpus",
+  "licence": "CC BY 4.0",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 3,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "CC BY 4.0"
+   ],
+   "dc.contributor.author": [
+    "Gaustad, Tanja"
+   ],
+   "dc.contributor.other": [
+    "McKellar, Cindy"
+   ],
+   "dc.date.accessioned": [
+    "2024-03-27T08:25:41Z"
+   ],
+   "dc.date.available": [
+    "2024-03-27T08:25:41Z"
+   ],
+   "dc.date.issued": [
+    "2024-01-31"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/674"
+   ],
+   "dc.description": [
+    "NCHLT corpus of morphologically annotated tokens in Setswana converted to the tags used during phases 1 and 2 of the SADiLaR-II project. \r\nThe data is given as txt files. Each line consists of a token and the corresponding morphological analysis, tab separated.\r\nThe file for Setswana contains a total of 72,609 tokens. All the data has been automatically converted, then manually checked and re-annotated where necessary by linguistic experts as well as quality controlled. Please see the included protocol for more details on the morphological tags used."
+   ],
+   "dc.format": [
+    "text"
+   ],
+   "dc.format.extent": [
+    "72,609 tokens"
+   ],
+   "dc.format.medium": [
+    "N/A"
+   ],
+   "dc.format.size": [
+    "2Mb"
+   ],
+   "dc.publisher": [
+    "Centre for Text Technology (CTexT)"
+   ],
+   "dc.subject": [
+    "morphology",
+    "annotated"
+   ],
+   "dc.title": [
+    "Morphologically annotated corpus for Setswana"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "annotated text corpus"
+   ],
+   "dc.version": [
+    "1.0"
+   ],
+   "dc.project": [
+    "Linguistic corpus enrichment for South African languages"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Setswana"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/689",
+  "title": "CSIR SAMA Speech Corpus Manual Datasets",
+  "description": "The evaluation corpus contains orthographically transcribed broadband speech in Afrikaans, isiXhosa, isiZulu, Sepedi, Sesotho, Tshivenḓa all part of South Africa’s eleven official written languages. The audio was harvested as MP3 podcasts and automatically segmented and transcribed. Segment transcriptions are provided in XML format. \n&lt;br&gt;Afrikaans\n&lt;br&gt;• News-20:04:15-Bulletins:377\n&lt;br&gt;• Drama-12:35:47-Episodes: 351\n&lt;br&gt;Sepedi \n&lt;br&gt;• Drama-10:25:16-Episodes: 321\n&lt;br&gt;Sesotho\n&lt;br&gt;• News-14:49:11-Bulletins:326\n&lt;br&gt;• Drama-10:01:17-Episodes: 200\n&lt;br&gt;isiXhosa\n&lt;br&gt;• News-14:57:20-Bulletins: 325\n&lt;br&gt;• Drama-09:41:42-Episodes: 190\n&lt;br&gt;isiZulu\n&lt;br&gt;• News-15:55:14-Bulletins:349\n&lt;br&gt;• Drama-07:58:10-Episodes: 124\n&lt;br&gt;Tshivenḓa\n&lt;br&gt;• Drama-12:32:29-Episodes: 275",
+  "url": "https://hdl.handle.net/20.500.12185/689",
+  "date_issued": "2023-12",
+  "languages": [
+   "af",
+   "xh",
+   "zu",
+   "nso",
+   "st",
+   "ve"
+  ],
+  "resource_type": "speech",
+  "licence": "Creative Commons Attribution 4.0 International (CC-BY 4.0): https://www.creativecommons.org/licenses/by/4.0/",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 6,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 4.0 International (CC-BY 4.0): https://www.creativecommons.org/licenses/by/4.0/"
+   ],
+   "dc.contributor.author": [
+    "Badenhorst, Jaco",
+    "Mak, Franco"
+   ],
+   "dc.date.accessioned": [
+    "2025-02-13T13:50:52Z",
+    "2025-08-21T14:20:43Z"
+   ],
+   "dc.date.available": [
+    "2025-02-13T13:50:52Z",
+    "2025-08-21T14:20:43Z"
+   ],
+   "dc.date.issued": [
+    "2023-12"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/689"
+   ],
+   "dc.description": [
+    "The evaluation corpus contains orthographically transcribed broadband speech in Afrikaans, isiXhosa, isiZulu, Sepedi, Sesotho, Tshivenḓa all part of South Africa’s eleven official written languages. The audio was harvested as MP3 podcasts and automatically segmented and transcribed. Segment transcriptions are provided in XML format. \n&lt;br&gt;Afrikaans\n&lt;br&gt;• News-20:04:15-Bulletins:377\n&lt;br&gt;• Drama-12:35:47-Episodes: 351\n&lt;br&gt;Sepedi \n&lt;br&gt;• Drama-10:25:16-Episodes: 321\n&lt;br&gt;Sesotho\n&lt;br&gt;• News-14:49:11-Bulletins:326\n&lt;br&gt;• Drama-10:01:17-Episodes: 200\n&lt;br&gt;isiXhosa\n&lt;br&gt;• News-14:57:20-Bulletins: 325\n&lt;br&gt;• Drama-09:41:42-Episodes: 190\n&lt;br&gt;isiZulu\n&lt;br&gt;• News-15:55:14-Bulletins:349\n&lt;br&gt;• Drama-07:58:10-Episodes: 124\n&lt;br&gt;Tshivenḓa\n&lt;br&gt;• Drama-12:32:29-Episodes: 275"
+   ],
+   "dc.format": [
+    "WAV"
+   ],
+   "dc.publisher": [
+    "Voice Computing (VC) Research Group at the CSIR Nextgen Enterprises and Institutions (NGEI)",
+    "SADiLaR"
+   ],
+   "dc.subject": [
+    "Speech corpora",
+    "Data harvesting",
+    "Transcription",
+    "Segmentation"
+   ],
+   "dc.title": [
+    "CSIR SAMA Speech Corpus Manual Datasets"
+   ],
+   "dc.media.type": [
+    "Speech"
+   ],
+   "dc.media.category": [
+    "Annotated Monolingual Speech Corpus"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Afrikaans",
+    "isiXhosa",
+    "isiZulu",
+    "Sepedi",
+    "Sesotho",
+    "Tshivenda"
+   ],
+   "local.url": [
+    "https://repo.sadilar.org/handle/20.500.12185/9/submit/6e66107b60294b642f8b2b1e317c71205c3e3034.continue"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/700",
+  "title": "Sepedi Domain corpus POS annotated (5 domains)",
+  "description": "This deliverable contains part-of-speech tagged data from five different text types for Sepedi.\n\nThe text types included are:\n\n- CAPS gr12 (Academic)\n- MA/PhD Theses (Academic)\n- Magazines (Non-Academic)\n- News (Non-Academic)\n- Novels (Fiction)\n\nThe data is given as txt files where each line contains a token and the corresponding POS tag, tab separated.\n\nEach text type data file contains 13,000+ tokens, amounting to a total of 75,017 tokens for the language. Please see the included protocol for more details on the POS tags used.\n\nThis data is a combination of new data with the previously published smaller data set &quot;POS annotated corpus in 5 different genres for Sepedi&quot; https://hdl.handle.net/20.500.12185/670.\n\nPlease see Tanja Gaustad, Roald Eiselen, Cindy McKellar (2026). Extension of Linguistic Resources for South African Languages: Part-of-Speech Annotated Domain-Specific Data. Proceedings of the Seventh Workshop on Resources for African Indigenous Languages (RAIL) (collocated with LREC 2026) for more detailed information.",
+  "url": "https://hdl.handle.net/20.500.12185/700",
+  "date_issued": "2026-03-31",
+  "languages": [
+   "nso"
+  ],
+  "resource_type": "corpus",
+  "licence": "Creative Commons Attribution 4.0 International",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 7,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 4.0 International"
+   ],
+   "dc.contributor.author": [
+    "Gaustad, Tanja"
+   ],
+   "dc.contributor.other": [
+    "McKellar, Cindy",
+    "Gent, Sunny"
+   ],
+   "dc.date.accessioned": [
+    "2026-03-26T12:55:06Z"
+   ],
+   "dc.date.available": [
+    "2026-03-26T12:55:06Z"
+   ],
+   "dc.date.issued": [
+    "2026-03-31"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/700"
+   ],
+   "dc.description": [
+    "This deliverable contains part-of-speech tagged data from five different text types for Sepedi.\n\nThe text types included are:\n\n- CAPS gr12 (Academic)\n- MA/PhD Theses (Academic)\n- Magazines (Non-Academic)\n- News (Non-Academic)\n- Novels (Fiction)\n\nThe data is given as txt files where each line contains a token and the corresponding POS tag, tab separated.\n\nEach text type data file contains 13,000+ tokens, amounting to a total of 75,017 tokens for the language. Please see the included protocol for more details on the POS tags used.\n\nThis data is a combination of new data with the previously published smaller data set &quot;POS annotated corpus in 5 different genres for Sepedi&quot; https://hdl.handle.net/20.500.12185/670.\n\nPlease see Tanja Gaustad, Roald Eiselen, Cindy McKellar (2026). Extension of Linguistic Resources for South African Languages: Part-of-Speech Annotated Domain-Specific Data. Proceedings of the Seventh Workshop on Resources for African Indigenous Languages (RAIL) (collocated with LREC 2026) for more detailed information."
+   ],
+   "dc.format": [
+    "text"
+   ],
+   "dc.format.extent": [
+    "75017 tokens"
+   ],
+   "dc.format.medium": [
+    "N/A"
+   ],
+   "dc.format.size": [
+    "1 Mb"
+   ],
+   "dc.publisher": [
+    "North-West University - Centre for Text Technology (CTexT)"
+   ],
+   "dc.subject": [
+    "Sepedi, POS annotated, domain-specific, annotated corpus"
+   ],
+   "dc.title": [
+    "Sepedi Domain corpus POS annotated (5 domains)"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "annotated domain-specific corpus"
+   ],
+   "dc.version": [
+    "1.0"
+   ],
+   "dc.project": [
+    "Update and extension of linguistic resources and core technologies for South African languages"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Sepedi"
+   ]
+  }
+ },
+ {
+  "handle": "20.500.12185/709",
+  "title": "NCHLT Sesotho POS and Lemma annotated corpus",
+  "description": "NCHLT corpora with tokens lemmatised and converted to POS tags used during the SADiLaR-II project for Sesotho. The POS tag conversion results have been thoroughly quality controlled by linguistic experts. Part of the multilingual NCHLT data set where each text type data file contains approximately 45,000 tokens for the conjunctive languages and 75,000 tokens for the disjunctive languages. \n\nSesotho dataset (Lemma, POS annotated)\t\tTRAIN: 66,881 tokens; TEST: 6,849 tokens; Total: 73,730 tokens\n\nPlease see the included protocols for more details on the POS tags used and on the lemmatisation process. \n\nThe data is given as txt files where each line contains a token, the corresponding lemma, morphological analysis and POS tag, all tab separated. The morphological information originates from a previous project &quot;SADiLaR II (Extension): Linguistic corpus enrichment for South African languages&quot; (see handles below for the data with only morphological analysis included).\n\nThe data has been split into Train and Test sets according to the original NCHLT data (see handles below for the original NCHLT data).\n\nNB: There can be tokenisation differences between this release of the NCHLT data, the original data and the morphologically annotated data due to corrections.\n\nMorphological information included from:\nMorphologically annotated corpus for Sesotho\thttps://hdl.handle.net/20.500.12185/676\n\nOriginal NCHLT data:\nNCHLT Sesotho Annotated Text Corpora\t\thttps://hdl.handle.net/20.500.12185/332",
+  "url": "https://hdl.handle.net/20.500.12185/709",
+  "date_issued": "2026-03-31",
+  "languages": [
+   "st"
+  ],
+  "resource_type": "corpus",
+  "licence": "Creative Commons Attribution 4.0 International",
+  "doi": "",
+  "islrn": "",
+  "downloadable_files": 5,
+  "access_status": "open.access",
+  "fields": {
+   "dc.rights.license": [
+    "Creative Commons Attribution 4.0 International"
+   ],
+   "dc.contributor.author": [
+    "Gaustad, Tanja"
+   ],
+   "dc.contributor.other": [
+    "McKellar, Cindy",
+    "Gent, Sunny"
+   ],
+   "dc.date.accessioned": [
+    "2026-03-26T12:59:59Z"
+   ],
+   "dc.date.available": [
+    "2026-03-26T12:59:59Z"
+   ],
+   "dc.date.issued": [
+    "2026-03-31"
+   ],
+   "dc.identifier.uri": [
+    "https://hdl.handle.net/20.500.12185/709"
+   ],
+   "dc.description": [
+    "NCHLT corpora with tokens lemmatised and converted to POS tags used during the SADiLaR-II project for Sesotho. The POS tag conversion results have been thoroughly quality controlled by linguistic experts. Part of the multilingual NCHLT data set where each text type data file contains approximately 45,000 tokens for the conjunctive languages and 75,000 tokens for the disjunctive languages. \n\nSesotho dataset (Lemma, POS annotated)\t\tTRAIN: 66,881 tokens; TEST: 6,849 tokens; Total: 73,730 tokens\n\nPlease see the included protocols for more details on the POS tags used and on the lemmatisation process. \n\nThe data is given as txt files where each line contains a token, the corresponding lemma, morphological analysis and POS tag, all tab separated. The morphological information originates from a previous project &quot;SADiLaR II (Extension): Linguistic corpus enrichment for South African languages&quot; (see handles below for the data with only morphological analysis included).\n\nThe data has been split into Train and Test sets according to the original NCHLT data (see handles below for the original NCHLT data).\n\nNB: There can be tokenisation differences between this release of the NCHLT data, the original data and the morphologically annotated data due to corrections.\n\nMorphological information included from:\nMorphologically annotated corpus for Sesotho\thttps://hdl.handle.net/20.500.12185/676\n\nOriginal NCHLT data:\nNCHLT Sesotho Annotated Text Corpora\t\thttps://hdl.handle.net/20.500.12185/332"
+   ],
+   "dc.format": [
+    "text"
+   ],
+   "dc.format.medium": [
+    "N/A"
+   ],
+   "dc.format.size": [
+    "0.5 Mb"
+   ],
+   "dc.publisher": [
+    "North-West University - Centre for Text Technology (CTexT)"
+   ],
+   "dc.subject": [
+    "Sesotho, POS annotated, Lemma annotated, NCHLT, annotated corpus"
+   ],
+   "dc.title": [
+    "NCHLT Sesotho POS and Lemma annotated corpus"
+   ],
+   "dc.media.type": [
+    "Text"
+   ],
+   "dc.media.category": [
+    "annotated multilingual corpus"
+   ],
+   "dc.version": [
+    "1.0"
+   ],
+   "dc.project": [
+    "Update and extension of linguistic resources and core technologies for South African languages"
+   ],
+   "dc.contact.name": [
+    "[redacted]"
+   ],
+   "dc.contact.email": [
+    "[redacted]"
+   ],
+   "dc.languages": [
+    "Sesotho"
+   ]
+  }
+ }
+]

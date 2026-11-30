@@ -1,0 +1,495 @@
+<?xml version='1.0' encoding='UTF-8'?><?xml-stylesheet href='static/style.xsl' type='text/xsl'?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-11-30T08:33:07Z</responseDate><request verb="ListRecords" metadataPrefix="xoai">https://repo.sadilar.org/server/oai/request</request><ListRecords><record><header><identifier>oai:repo.sadilar.org:20.500.12185/459</identifier><datestamp>2018-04-09T15:17:50Z</datestamp><setSpec>com_20.500.12185_1</setSpec><setSpec>col_20.500.12185_7</setSpec><setSpec>col_20.500.12185_9</setSpec></header><metadata><metadata xmlns="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.lyncode.com/xoai http://www.lyncode.com/xsd/xoai.xsd">
+   <element name="dc">
+      <element name="rights">
+         <element name="license">
+            <element name="none">
+               <field name="value">Creative Commons Attribution Non-Commercial No-Derivatives 3.0 South Africa license: http://creativecommons.org/licenses/by-nc-nd/3.0/za</field>
+            </element>
+         </element>
+      </element>
+      <element name="contributor">
+         <element name="author">
+            <element name="none">
+               <field name="value">Daniel van Niekerk</field>
+               <field name="value">Etienne Barnard</field>
+               <field name="value">Marelie Davel</field>
+               <field name="value">Aby Louw</field>
+               <field name="value">Alta de Waal</field>
+            </element>
+         </element>
+      </element>
+      <element name="date">
+         <element name="accessioned">
+            <element name="none">
+               <field name="value">2018-02-05T20:21:28Z</field>
+               <field name="value">2018-03-05T17:55:39Z</field>
+            </element>
+         </element>
+         <element name="available">
+            <element name="none">
+               <field name="value">2018-02-05T20:21:28Z</field>
+               <field name="value">2018-03-05T17:55:39Z</field>
+            </element>
+         </element>
+         <element name="issued">
+            <element name="none">
+               <field name="value">2013-03-27</field>
+            </element>
+         </element>
+      </element>
+      <element name="identifier">
+         <element name="citation">
+            <element name="none">
+               <field name="value">Badenhorst, Jaco, Charl van Heerden, Marelie Davel, and Etienne Barnard. &amp;quot;Collecting and evaluating speech recognition corpora for 11 South African languages.&amp;quot; Language resources and evaluation 45, no. 3 (2011): 289-309 - www.meraka.org.za/lwazi/publications/badenhorst09collecting.pdf?</field>
+            </element>
+         </element>
+         <element name="uri">
+            <element name="none">
+               <field name="value">https://hdl.handle.net/20.500.12185/459</field>
+            </element>
+         </element>
+         <element name="islrn">
+            <element name="none">
+               <field name="value">553-170-787-191-6</field>
+            </element>
+         </element>
+      </element>
+      <element name="description">
+         <element name="none">
+            <field name="value">Orthographic and phonemically aligned transcriptions</field>
+         </element>
+      </element>
+      <element name="format">
+         <element name="extent">
+            <element name="none">
+               <field name="value">82Mb (unzipped)</field>
+            </element>
+         </element>
+         <element name="medium">
+            <element name="none">
+               <field name="value">RIFF (Microsoft wav), TXT for orthographic transcriptions (UTF8), Textgrid files for phonemic transcriptions 16 KHz, 16 bits per sample Recording channel: Studio quality (microphone)</field>
+            </element>
+         </element>
+         <element name="size">
+            <element name="none">
+               <field name="value">41 mins</field>
+            </element>
+         </element>
+      </element>
+      <element name="language">
+         <element name="iso">
+            <element name="none">
+               <field name="value">nbl</field>
+            </element>
+         </element>
+      </element>
+      <element name="publisher">
+         <element name="none">
+            <field name="value">Meraka Institute, CSIR</field>
+         </element>
+      </element>
+      <element name="source">
+         <element name="none">
+            <field name="value">Books</field>
+            <field name="value">Government Documents</field>
+            <field name="value">Periodicals</field>
+            <field name="value">Web</field>
+         </element>
+      </element>
+      <element name="title">
+         <element name="none">
+            <field name="value">Lwazi isiNdebele TTS corpus</field>
+         </element>
+      </element>
+      <element name="type">
+         <element name="none">
+            <field name="value">Data</field>
+         </element>
+      </element>
+      <element name="media">
+         <element name="type">
+            <element name="none">
+               <field name="value">Speech</field>
+            </element>
+         </element>
+         <element name="category">
+            <element name="none">
+               <field name="value">Monolingual speech corpora: Annotated</field>
+            </element>
+         </element>
+      </element>
+      <element name="version">
+         <element name="none">
+            <field name="value">1.2</field>
+         </element>
+      </element>
+      <element name="project">
+         <element name="none">
+            <field name="value">Lwazi</field>
+         </element>
+      </element>
+      <element name="contact">
+         <element name="name">
+            <element name="none">
+               <field name="value">Contact Person</field>
+            </element>
+         </element>
+         <element name="email">
+            <element name="none">
+               <field name="value">contact@example.org</field>
+            </element>
+         </element>
+      </element>
+      <element name="languages">
+         <element name="none">
+            <field name="value">isiNdebele</field>
+         </element>
+      </element>
+      <element name="stratum">
+         <element name="none">
+            <field name="value">Phonetically balanced sentences were chosen to ensure adequate phone coverage, from the reference texts</field>
+         </element>
+      </element>
+   </element>
+   <element name="local">
+      <element name="collection">
+         <element name="primary">
+            <element name="none">
+               <field name="value">Resource Catalogue</field>
+            </element>
+         </element>
+         <element name="secondary">
+            <element name="none">
+               <field name="value">Resource Index</field>
+            </element>
+         </element>
+      </element>
+   </element>
+   <element name="bundles">
+      <element name="bundle">
+         <field name="name">THUMBNAIL</field>
+         <element name="bitstreams">
+            <element name="bitstream">
+               <field name="name">speech.tts.nr.png</field>
+               <field name="format">image/png</field>
+               <field name="size">8766</field>
+               <field name="url">https://repo.sadilar.org/bitstreams/e81ebde8-0aba-44a7-92d8-0b51e3a21992/download</field>
+               <field name="checksum">70d1ee5a7948be10ac3979582f898df2</field>
+               <field name="checksumAlgorithm">MD5</field>
+               <field name="sid">1</field>
+            </element>
+            <element name="bitstream">
+               <field name="name">tts.lwazi.nbl.1.2.zip.png</field>
+               <field name="format">image/png</field>
+               <field name="size">8766</field>
+               <field name="url">https://repo.sadilar.org/bitstreams/0d523920-07a2-48cf-a511-182d6e9b0fc3/download</field>
+               <field name="checksum">70d1ee5a7948be10ac3979582f898df2</field>
+               <field name="checksumAlgorithm">MD5</field>
+               <field name="sid">2</field>
+            </element>
+         </element>
+      </element>
+      <element name="bundle">
+         <field name="name">ORIGINAL</field>
+         <element name="bitstreams">
+            <element name="bitstream">
+               <field name="name">tts.lwazi.nbl.1.2.zip</field>
+               <field name="format">application/zip</field>
+               <field name="size">70228518</field>
+               <field name="url">https://repo.sadilar.org/bitstreams/df92e046-b8be-4e30-b925-9fc950490a18/download</field>
+               <field name="checksum">9b87650b2bf5e8791e14ccb6d43a194d</field>
+               <field name="checksumAlgorithm">MD5</field>
+               <field name="sid">3</field>
+            </element>
+         </element>
+      </element>
+   </element>
+   <element name="others">
+      <field name="handle">20.500.12185/459</field>
+      <field name="identifier">oai:repo.sadilar.org:20.500.12185/459</field>
+      <field name="lastModifyDate">2018-04-09 17:17:50.937</field>
+      <element name="access-status">
+         <field name="value">open.access</field>
+      </element>
+   </element>
+   <element name="repository">
+      <field name="url">https://repo.sadilar.org</field>
+      <field name="name">SADiLaR Language Resource Repository</field>
+      <field name="mail">contact@example.org</field>
+   </element>
+   <element name="license"/>
+</metadata></metadata></record><record><header><identifier>oai:repo.sadilar.org:20.500.12185/186</identifier><datestamp>2018-03-20T05:36:08Z</datestamp><setSpec>com_20.500.12185_1</setSpec><setSpec>col_20.500.12185_9</setSpec></header><metadata><metadata xmlns="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.lyncode.com/xoai http://www.lyncode.com/xsd/xoai.xsd">
+   <element name="dc">
+      <element name="date">
+         <element name="accessioned">
+            <element name="none">
+               <field name="value">2018-02-05T07:33:01Z</field>
+               <field name="value">2018-03-05T14:58:16Z</field>
+            </element>
+         </element>
+         <element name="available">
+            <element name="none">
+               <field name="value">2018-02-05T07:33:01Z</field>
+               <field name="value">2018-03-05T14:58:16Z</field>
+            </element>
+         </element>
+         <element name="issued">
+            <element name="none">
+               <field name="value">2013-07-01</field>
+            </element>
+         </element>
+      </element>
+      <element name="identifier">
+         <element name="uri">
+            <element name="none">
+               <field name="value">https://hdl.handle.net/20.500.12185/186</field>
+            </element>
+         </element>
+      </element>
+      <element name="description">
+         <element name="none">
+            <field name="value">Spelling checkers and hyphenators for South African languages compatible with Microsoft® Office 2000, XP, 2003, 2007, 2010 or Microsoft® Office 2013.  Extended research by CTexT ensures that spell checking and hyphenation occur effortlessly within the parameters of the standard written variant of each language. It also includes a comprehensive word list and hyphenation.</field>
+         </element>
+      </element>
+      <element name="language">
+         <element name="iso">
+            <element name="none">
+               <field name="value">nbl</field>
+            </element>
+         </element>
+      </element>
+      <element name="publisher">
+         <element name="none">
+            <field name="value">Centre for Text Technology (CTexT)</field>
+         </element>
+      </element>
+      <element name="title">
+         <element name="none">
+            <field name="value">isiNdebele Spelling Checker 1.0</field>
+         </element>
+      </element>
+      <element name="type">
+         <element name="none">
+            <field name="value">Applications</field>
+         </element>
+      </element>
+      <element name="media">
+         <element name="type">
+            <element name="none">
+               <field name="value">Text</field>
+            </element>
+         </element>
+      </element>
+      <element name="version">
+         <element name="none">
+            <field name="value">N/A</field>
+         </element>
+      </element>
+      <element name="contact">
+         <element name="name">
+            <element name="none">
+               <field name="value">Contact Person</field>
+            </element>
+         </element>
+         <element name="email">
+            <element name="none">
+               <field name="value">contact@example.org</field>
+            </element>
+         </element>
+      </element>
+      <element name="languages">
+         <element name="none">
+            <field name="value">isiNdebele</field>
+         </element>
+      </element>
+   </element>
+   <element name="local">
+      <element name="collection">
+         <element name="primary">
+            <element name="none">
+               <field name="value">Resource Index</field>
+            </element>
+         </element>
+      </element>
+   </element>
+   <element name="bundles">
+      <element name="bundle">
+         <field name="name">THUMBNAIL</field>
+         <element name="bitstreams">
+            <element name="bitstream">
+               <field name="name">Text.Index_14.png</field>
+               <field name="format">image/png</field>
+               <field name="size">4787</field>
+               <field name="url">https://repo.sadilar.org/bitstreams/1086d34f-0a43-4301-8188-68a8bbeacf0b/download</field>
+               <field name="checksum">b542e4b0f10930ef28d8305e1f24a0e7</field>
+               <field name="checksumAlgorithm">MD5</field>
+               <field name="sid">1</field>
+            </element>
+         </element>
+      </element>
+   </element>
+   <element name="others">
+      <field name="handle">20.500.12185/186</field>
+      <field name="identifier">oai:repo.sadilar.org:20.500.12185/186</field>
+      <field name="lastModifyDate">2018-03-20 07:36:08.381</field>
+      <element name="access-status">
+         <field name="value">metadata.only</field>
+      </element>
+   </element>
+   <element name="repository">
+      <field name="url">https://repo.sadilar.org</field>
+      <field name="name">SADiLaR Language Resource Repository</field>
+      <field name="mail">contact@example.org</field>
+   </element>
+   <element name="license"/>
+</metadata></metadata></record><record><header><identifier>oai:repo.sadilar.org:20.500.12185/146</identifier><datestamp>2018-03-20T05:36:08Z</datestamp><setSpec>com_20.500.12185_1</setSpec><setSpec>col_20.500.12185_9</setSpec></header><metadata><metadata xmlns="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.lyncode.com/xoai http://www.lyncode.com/xsd/xoai.xsd">
+   <element name="dc">
+      <element name="date">
+         <element name="accessioned">
+            <element name="none">
+               <field name="value">2018-02-05T07:33:07Z</field>
+               <field name="value">2018-03-05T14:58:07Z</field>
+            </element>
+         </element>
+         <element name="available">
+            <element name="none">
+               <field name="value">2018-02-05T07:33:07Z</field>
+               <field name="value">2018-03-05T14:58:07Z</field>
+            </element>
+         </element>
+         <element name="issued">
+            <element name="none">
+               <field name="value">2015-01-30</field>
+            </element>
+         </element>
+      </element>
+      <element name="identifier">
+         <element name="uri">
+            <element name="none">
+               <field name="value">https://hdl.handle.net/20.500.12185/146</field>
+            </element>
+         </element>
+      </element>
+      <element name="description">
+         <element name="none">
+            <field name="value">Normalises input files to txt, utf8, replaces smart quotes with straight quotes, removes empty lines, etc.</field>
+         </element>
+      </element>
+      <element name="language">
+         <element name="iso">
+            <element name="none">
+               <field name="value">afr</field>
+               <field name="value">eng</field>
+               <field name="value">nbl</field>
+               <field name="value">xho</field>
+               <field name="value">zul</field>
+               <field name="value">sot</field>
+               <field name="value">nso</field>
+               <field name="value">tsn</field>
+               <field name="value">ssw</field>
+               <field name="value">ven</field>
+               <field name="value">tso</field>
+            </element>
+         </element>
+      </element>
+      <element name="publisher">
+         <element name="none">
+            <field name="value">North-West University</field>
+            <field name="value">Centre for Text Technology (CTexT)</field>
+         </element>
+      </element>
+      <element name="title">
+         <element name="none">
+            <field name="value">Format Normaliser 1.0.</field>
+         </element>
+      </element>
+      <element name="type">
+         <element name="none">
+            <field name="value">Modules</field>
+         </element>
+      </element>
+      <element name="media">
+         <element name="type">
+            <element name="none">
+               <field name="value">Text</field>
+            </element>
+         </element>
+         <element name="category">
+            <element name="none">
+               <field name="value">Format Normaliser</field>
+            </element>
+         </element>
+      </element>
+      <element name="version">
+         <element name="none">
+            <field name="value">N/A</field>
+         </element>
+      </element>
+      <element name="contact">
+         <element name="name">
+            <element name="none">
+               <field name="value">Contact Person</field>
+            </element>
+         </element>
+         <element name="email">
+            <element name="none">
+               <field name="value">contact@example.org</field>
+            </element>
+         </element>
+      </element>
+      <element name="languages">
+         <element name="none">
+            <field name="value">Afrikaans</field>
+            <field name="value">English</field>
+            <field name="value">isiNdebele</field>
+            <field name="value">isiXhosa</field>
+            <field name="value">isiZulu</field>
+            <field name="value">Sesotho sa Leboa (Sepedi)</field>
+            <field name="value">Setswana</field>
+            <field name="value">Sesotho</field>
+            <field name="value">Siswati</field>
+            <field name="value">Tshivenda</field>
+            <field name="value">Xitsonga</field>
+         </element>
+      </element>
+   </element>
+   <element name="local">
+      <element name="collection">
+         <element name="primary">
+            <element name="none">
+               <field name="value">Resource Index</field>
+            </element>
+         </element>
+      </element>
+   </element>
+   <element name="bundles">
+      <element name="bundle">
+         <field name="name">THUMBNAIL</field>
+         <element name="bitstreams">
+            <element name="bitstream">
+               <field name="name">text.index.all.png</field>
+               <field name="format">image/png</field>
+               <field name="size">6730</field>
+               <field name="url">https://repo.sadilar.org/bitstreams/a750006b-3b81-4427-a5f7-b8f7243edca2/download</field>
+               <field name="checksum">d7f87adaa2333f352971deb64691cbb5</field>
+               <field name="checksumAlgorithm">MD5</field>
+               <field name="sid">1</field>
+            </element>
+         </element>
+      </element>
+   </element>
+   <element name="others">
+      <field name="handle">20.500.12185/146</field>
+      <field name="identifier">oai:repo.sadilar.org:20.500.12185/146</field>
+      <field name="lastModifyDate">2018-03-20 07:36:08.035</field>
+      <element name="access-status">
+         <field name="value">metadata.only</field>
+      </element>
+   </element>
+   <element name="repository">
+      <field name="url">https://repo.sadilar.org</field>
+      <field name="name">SADiLaR Language Resource Repository</field>
+      <field name="mail">contact@example.org</field>
+   </element>
+   <element name="license"/>
+</metadata></metadata></record><record><header status="deleted"><identifier>oai:repo.sadilar.org:20.500.12185/216</identifier><datestamp>2018-03-20T05:36:08Z</datestamp><setSpec>com_20.500.12185_1</setSpec><setSpec>col_20.500.12185_9</setSpec></header></record><resumptionToken completeListSize="571" cursor="0">xoai////100</resumptionToken></ListRecords></OAI-PMH>

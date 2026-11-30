@@ -1,0 +1,46 @@
+# Settings for the reuse finder.
+
+[repository]
+# Every SADiLaR handle starts with this prefix. Sources that search full text
+# are asked once how many works mention any handle at all.
+handle_prefix = "20.500.12185"
+# Works hosted here are the repository's own records, not reuse.
+own_hosts = ["repo.sadilar.org", "hdl.handle.net/20.500.12185"]
+
+[titles]
+# A title is only searched for when it is distinctive enough that an exact
+# match is meaningful. "Afrikaans word embeddings" is not distinctive;
+# "NCHLT isiZulu Speech Corpus" is.
+min_words = 3
+min_characters = 12
+# Title matches are MEDIUM confidence only if the title has at least this many
+# specific words (not generic, not language names) or an acronym such as
+# NCHLT. Otherwise they are LOW: shown, but not counted as reuse.
+min_specific_words = 2
+# A work whose own title is this similar (0 to 1) to the resource title is the
+# publication that describes the resource: LOW, not counted as reuse.
+describing_title_similarity = 0.85
+# Words that do not make a title distinctive on their own. A title needs at
+# least one word outside this list (and outside the language names).
+generic_words = [
+  "a", "an", "and", "the", "of", "for", "in", "on", "to", "with", "by", "from", "south", "african", "africa",
+  "language", "languages", "corpus", "corpora", "speech", "text", "texts", "word", "words", "data", "dataset",
+  "datasets", "set", "embeddings", "embedding", "string", "model", "models", "dictionary", "lexicon", "list",
+  "tagger", "tagging", "pos", "part", "speech", "lemmatiser", "lemmatizer", "parser", "analyser", "analyzer",
+  "morphological", "annotated", "unannotated", "monolingual", "multilingual", "parallel", "aligned", "bilingual",
+  "english", "version", "v1", "v2", "1", "2", "3", "test", "training", "resource", "resources", "tool", "tools",
+  "terminology", "terms", "glossary", "recognition", "asr", "tts", "synthesis", "text-to-speech", "translation",
+  "machine", "memory", "spellchecker", "spelling", "checker", "named", "entity", "ner", "phrase", "chunker",
+  "tokeniser", "sentence", "separator", "core", "technologies", "technology", "compound", "analysis",
+  "pronunciation", "lexica", "frequency", "orthographic", "transcriptions", "audio", "recordings", "collection",
+]
+
+[exclude]
+# Works that mention resources but are not evidence of reuse, with the reason.
+# Matched against the work id or DOI returned by a source.
+works = [
+  { id = "10.5334/johd.523", reason = "The SADiLaR repository case study paper itself (it analyses the repository rather than reusing a resource)." },
+]
+# A work is treated as a copy of the resource itself (not reuse) when it is a
+# dataset whose title is this similar (0 to 1) to the resource title.
+mirror_title_similarity = 0.85

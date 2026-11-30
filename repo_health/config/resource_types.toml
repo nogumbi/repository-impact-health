@@ -1,0 +1,50 @@
+# How repository records are grouped into resource types for the coverage map.
+#
+# Types are tried in order; the first match wins. A type matches when ANY of
+# its `when` clauses matches. A clause matches when, for EVERY field it names,
+# some value of that field contains one of the listed words (case insensitive).
+# Records that match nothing are "other".
+
+[[types]]
+name = "model"
+label = "Model or embeddings"
+when = [
+  { "dc.media.category" = ["embedding", "language model"] },
+]
+
+[[types]]
+name = "tool"
+label = "Tool or application"
+when = [
+  { "dc.type" = ["modules", "applications", "tools", "software"] },
+  { "dc.media.category" = ["tagger", "lemmatiser", "parser", "analyser", "tts", "recognition", "application", "tool", "converter", "normaliser", "sequence labelling", "programs"] },
+  { "dc.title" = ["tagger", "recogniser", "aligner", "server", "platform", "scripts", "systems", "parser"] },
+]
+
+[[types]]
+name = "dictionary"
+label = "Dictionary or lexicon"
+when = [
+  { "dc.media.category" = ["dictionar", "lexic", "lexicon", "wordnet", "terminology", "lexical database", "wordlist", "word list"] },
+  { "dc.title" = ["terminology list", "wordlist", "word list", "dictionary", "lexicon", "glossary"] },
+]
+
+[[types]]
+name = "speech"
+label = "Speech corpus"
+when = [
+  { "dc.media.category" = ["speech corp", "speech corpus", "speech data"] },
+  { "dc.media.type" = ["speech"], "dc.type" = ["data"] },
+  { "dc.media.type" = ["speech"], "dc.media.category" = ["corp"] },
+  { "dc.media.category" = ["speech recordings"] },
+  { "dc.media.type" = ["speech", "multimodal"], "dc.title" = ["corpus", "database", "archive", "recordings"] },
+]
+
+[[types]]
+name = "corpus"
+label = "Text corpus"
+when = [
+  { "dc.media.category" = ["corp", "treebank", "translation memory", "text", "data set"] },
+  { "dc.type" = ["data"] },
+  { "dc.title" = ["corpus", "dataset", "data set", "collection", "texts", "audit"] },
+]
